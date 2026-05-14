@@ -1,0 +1,13 @@
+# android-ui 本地忽略规则
+# 根 .gitignore 已覆盖大部分规则，此文件补充 android-ui 特有项
+
+# Capacitor 自动生成（www/ 由 cap sync 生成）
+www/
+
+# 本地构建产物
+*.apk
+*.aab
+
+# 签名文件
+*.keystore
+*.jks

@@ -1,0 +1,56 @@
+# ============================================================
+# 易览（Yilan）项目 .gitignore
+# ============================================================
+
+# --- 依赖 ---
+node_modules/
+
+# --- 构建产物 ---
+*.apk
+*.aab
+dist/
+build/
+*.tsbuildinfo
+apps/android-ui/www/
+apps/android-ui/android/app/src/main/assets/public/
+apps/android-ui/android/app/build/
+apps/android-ui/android/.gradle/
+apps/android-ui/android/build/
+apps/android-ui/android/capacitor-cordova-android-plugins/build/
+
+# --- Android SDK 与工具（本地开发环境，不入库） ---
+apps/android-ui/android-sdk/
+apps/android-ui/android-tools/
+
+# --- 签名密钥 ---
+*.keystore
+*.jks
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# --- 环境变量 ---
+.env
+.env.local
+.env.*.local
+
+# --- 临时文件 ---
+*.tmp
+*.log
+coverage/

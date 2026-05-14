@@ -1,0 +1,13 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/iching-framework" },
+    { "path": "packages/bazi-engine" },
+    { "path": "packages/tarot-engine" },
+    { "path": "packages/ziwei-engine" },
+    { "path": "packages/astrology-engine" },
+    { "path": "packages/ai-engine" },
+    { "path": "packages/profile-engine" },
+    { "path": "apps/android-ui" }
+  ]
+}

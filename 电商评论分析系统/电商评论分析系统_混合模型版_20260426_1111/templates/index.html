@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电商评论分析系统</title>
+    <link href="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.bootcdn.net/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="{{ url_for('static', filename='css/app.css') }}" rel="stylesheet">
+    <script src="https://cdn.bootcdn.net/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
+    <script src="https://cdn.bootcdn.net/ajax/libs/twitter-bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.bootcdn.net/ajax/libs/echarts/5.4.3/echarts.min.js"></script>
+</head>
+<body data-initial-step="{{ current_step|default(1) }}">
+<div class="loading-overlay" id="loadingOverlay" aria-live="polite" aria-busy="true">
+    <div class="loading-card">
+        <div class="spinner-border" role="status" aria-hidden="true"></div>
+        <div class="loading-text" id="loadingText">处理中...</div>
+    </div>
+</div>
+
+<div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+<div class="app-shell">
+    <aside class="app-sidebar">
+        <div class="brand-block">
+            <div class="brand-mark"><i class="fas fa-chart-line"></i></div>
+            <div>
+                <div class="brand-kicker">Review Intelligence</div>
+                <h1>电商评论分析系统</h1>
+                <p>上传、预处理、建模、洞察和导出</p>
+            </div>
+        </div>
+
+        <div class="session-card">
+            <span class="session-label">当前数据</span>
+            <strong id="headerStatus">未上传数据</strong>
+        </div>
+
+        <nav class="step-wizard" id="stepWizard" aria-label="分析流程">
+            <button type="button" class="step-item active" data-step="1">
+                <span class="step-number">1</span>
+                <span class="step-copy">
+                    <span class="step-label"><i class="fas fa-upload"></i> 上传</span>
+                    <span class="step-hint">导入评论数据</span>
+                </span>
+            </button>
+            <button type="button" class="step-item" data-step="2">
+                <span class="step-number">2</span>
+                <span class="step-copy">
+                    <span class="step-label"><i class="fas fa-cogs"></i> 预处理</span>
+                    <span class="step-hint">分词与清洗</span>
+                </span>
+            </button>
+            <button type="button" class="step-item" data-step="3">
+                <span class="step-number">3</span>
+                <span class="step-copy">
+                    <span class="step-label"><i class="fas fa-brain"></i> 训练评估</span>
+                    <span class="step-hint">可选模型训练</span>
+                </span>
+            </button>
+            <button type="button" class="step-item" data-step="4">
+                <span class="step-number">4</span>
+                <span class="step-copy">
+                    <span class="step-label"><i class="fas fa-smile"></i> 情感分析</span>
+                    <span class="step-hint">模型判定情感</span>
+                </span>
+            </button>
+            <button type="button" class="step-item" data-step="5">
+                <span class="step-number">5</span>
+                <span class="step-copy">
+                    <span class="step-label"><i class="fas fa-tags"></i> 主题分析</span>
+                    <span class="step-hint">提取核心主题</span>
+                </span>
+            </button>
+            <button type="button" class="step-item" data-step="6">
+                <span class="step-number">6</span>
+                <span class="step-copy">
+                    <span class="step-label"><i class="fas fa-chart-bar"></i> 可视化</span>
+                    <span class="step-hint">图表与明细</span>
+                </span>
+            </button>
+            <button type="button" class="step-item" data-step="7">
+                <span class="step-number">7</span>
+                <span class="step-copy">
+                    <span class="step-label"><i class="fas fa-download"></i> 导出</span>
+                    <span class="step-hint">生成 Excel 报告</span>
+                </span>
+            </button>
+        </nav>
+
+        <button type="button" class="btn btn-outline-danger btn-sm sidebar-reset" data-action="resetAll">
+            <i class="fas fa-trash-alt"></i> 重置数据
+        </button>
+    </aside>
+
+    <main class="app-main">
+        <header class="topbar">
+            <div>
+                <div class="topbar-eyebrow" id="currentStepMeta">步骤 1 / 7</div>
+                <h2 id="currentStepTitle">上传评论数据</h2>
+                <p id="currentStepSubtitle">导入 CSV 或 Excel 评论数据，系统会自动识别评论、类别和标签列。</p>
+            </div>
+            <div class="topbar-stats">
+                <div class="top-stat">
+                    <span>流程状态</span>
+                    <strong id="workflowStatus">等待上传</strong>
+                </div>
+                <div class="top-stat">
+                    <span>数据量</span>
+                    <strong id="topRecordCount">0</strong>
+                </div>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <section class="step-panel active" id="step1" data-title="上传评论数据" data-subtitle="导入 CSV 或 Excel 评论数据，系统会自动识别评论、类别和标签列。">
+                <div class="workspace-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3><i class="fas fa-upload"></i> 上传评论数据</h3>
+                            <p>支持 CSV、Excel 格式，文件大小不超过 50MB。第一行应为列标题。</p>
+                        </div>
+                    </div>
+                    <div class="file-upload-area" id="uploadArea" role="button" tabindex="0" data-action="selectFile">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <div class="upload-title">点击选择文件或拖拽到此处</div>
+                        <div class="upload-meta">支持 .csv, .xlsx, .xls</div>
+                        <input type="file" id="fileInput" accept=".csv,.xlsx,.xls" hidden>
+                    </div>
+                </div>
+
+                <div id="uploadPreview" class="result-section is-hidden">
+                    <div class="metrics-grid metrics-grid-4">
+                        <div class="stat-card">
+                            <div class="stat-icon text-primary"><i class="fas fa-file-alt"></i></div>
+                            <div class="stat-value stat-value-file" id="fileNameDisplay">-</div>
+                            <div class="stat-label">文件名</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon text-success"><i class="fas fa-list"></i></div>
+                            <div class="stat-value" id="recordCount">0</div>
+                            <div class="stat-label">评论数</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon text-info"><i class="fas fa-columns"></i></div>
+                            <div class="stat-value" id="columnCount">0</div>
+                            <div class="stat-label">列数</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon text-warning"><i class="fas fa-font"></i></div>
+                            <div class="stat-value" id="textColumnDisplay">-</div>
+                            <div class="stat-label">评论文本列</div>
+                        </div>
+                    </div>
+                    <div class="notice-bar" id="fieldMappingDisplay"></div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact">
+                            <h3>数据预览</h3>
+                        </div>
+                        <div class="data-table-wrapper">
+                            <table class="table table-hover table-sm align-middle" id="previewTable">
+                                <thead></thead>
+                                <tbody></tbody>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="action-row">
+                        <button class="btn btn-primary" type="button" data-action="goToStep" data-step-target="2">
+                            下一步：预处理 <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-panel" id="step2" data-title="文本预处理" data-subtitle="对评论文本进行分词、停用词过滤和高频词统计。">
+                <div class="workspace-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3><i class="fas fa-cogs"></i> 文本预处理</h3>
+                            <p>使用 jieba 分词，去除停用词和标点符号。</p>
+                        </div>
+                        <button class="btn btn-primary" type="button" id="btnPreprocess" data-action="runPreprocess">
+                            <i class="fas fa-play"></i> 开始预处理
+                        </button>
+                    </div>
+                </div>
+
+                <div id="preprocessResult" class="result-section is-hidden">
+                    <div class="metrics-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon text-primary"><i class="fas fa-file-word"></i></div>
+                            <div class="stat-value" id="totalWords">0</div>
+                            <div class="stat-label">总词数</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon text-success"><i class="fas fa-bookmark"></i></div>
+                            <div class="stat-value" id="uniqueWords">0</div>
+                            <div class="stat-label">去重词数</div>
+                        </div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact">
+                            <h3>高频词 TOP 30</h3>
+                        </div>
+                        <div class="chart-container" id="wordFreqChart"></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="btn btn-primary" type="button" data-action="goToStep" data-step-target="3">
+                            下一步：训练评估 <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-panel" id="step3" data-title="模型训练与评估" data-subtitle="可训练 LSTM 模型，也可以直接进入情感分析使用词典或混合模型。">
+                <div class="workspace-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3><i class="fas fa-brain"></i> LSTM 模型训练</h3>
+                            <p>使用上传数据中的真实标签训练 BiLSTM。若数据没有标签，可跳过训练并使用词典模型分析。</p>
+                        </div>
+                    </div>
+                    <div class="control-grid">
+                        <label class="field-control">
+                            <span>训练轮数</span>
+                            <input type="number" class="form-control" id="trainEpochs" value="5" min="1" max="30">
+                        </label>
+                        <label class="field-control">
+                            <span>批大小</span>
+                            <input type="number" class="form-control" id="trainBatchSize" value="64" min="8" max="512">
+                        </label>
+                        <label class="field-control">
+                            <span>最大长度</span>
+                            <input type="number" class="form-control" id="trainMaxLen" value="128" min="32" max="512">
+                        </label>
+                        <label class="field-control">
+                            <span>词向量维度</span>
+                            <input type="number" class="form-control" id="trainEmbeddingDim" value="128" min="32" max="512">
+                        </label>
+                        <label class="field-control">
+                            <span>隐藏层维度</span>
+                            <input type="number" class="form-control" id="trainHiddenDim" value="128" min="32" max="512">
+                        </label>
+                        <label class="field-control">
+                            <span>Dropout</span>
+                            <input type="number" class="form-control" id="trainDropout" value="0.3" min="0" max="0.8" step="0.1">
+                        </label>
+                    </div>
+                    <div class="action-row">
+                        <button class="btn btn-primary" type="button" id="btnTrainModel" data-action="startTraining">
+                            <i class="fas fa-play"></i> 开始训练 LSTM
+                        </button>
+                        <button class="btn btn-outline-primary" type="button" id="btnEvaluateModel" data-action="evaluateModels">
+                            <i class="fas fa-clipboard-check"></i> 评估模型
+                        </button>
+                        <button class="btn btn-outline-secondary" type="button" data-action="goToStep" data-step-target="4">
+                            下一步：情感分析 <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="trainResult" class="result-section is-hidden">
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact">
+                            <h3>训练状态</h3>
+                        </div>
+                        <div class="progress train-progress">
+                            <div class="progress-bar" id="trainProgressBar" role="progressbar">0%</div>
+                        </div>
+                        <div class="status-line" id="trainStatusText">等待训练</div>
+                    </div>
+                </div>
+
+                <div id="evaluationResult" class="result-section is-hidden">
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>模型指标对比</h3></div>
+                        <div id="modelMetricsTable" class="data-table-wrapper"></div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>混合模型混淆矩阵</h3></div>
+                        <div id="confusionMatrixTable" class="data-table-wrapper"></div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>产品类别表现</h3></div>
+                        <div id="categoryMetricsTable" class="data-table-wrapper"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-panel" id="step4" data-title="情感分析" data-subtitle="系统会根据数据量和模型可用性自动选择情感分析策略。">
+                <div class="workspace-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3><i class="fas fa-smile"></i> 情感分析</h3>
+                            <p>系统会根据数据量和模型可用性自动选择情感分析策略。</p>
+                        </div>
+                        <button class="btn btn-primary" type="button" id="btnSentiment" data-action="runSentiment">
+                            <i class="fas fa-play"></i> 自动分析
+                        </button>
+                    </div>
+                    <div class="auto-strategy-card" id="sentimentStrategyCard">
+                        <div class="strategy-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
+                        <div class="strategy-body">
+                            <span class="strategy-kicker">自动策略</span>
+                            <strong id="sentimentStrategyTitle">等待数据预处理</strong>
+                            <p id="sentimentStrategyReason">上传并预处理后，系统将自动选择词典、LSTM 或混合模型。</p>
+                            <div class="strategy-tags">
+                                <span id="sentimentDataBucket">数据规模：-</span>
+                                <span id="sentimentModelReady">LSTM：未就绪</span>
+                            </div>
+                        </div>
+                    </div>
+                    <details class="advanced-options">
+                        <summary>手动覆盖模型</summary>
+                        <div class="model-selector" id="modelSelector" role="radiogroup" aria-label="情感分析模型">
+                            <button type="button" class="model-card selected" data-model="auto" role="radio" aria-checked="true">
+                                <span class="model-name"><i class="fas fa-wand-magic-sparkles"></i> 自动选择</span>
+                                <span class="model-desc">按数据量和 LSTM 可用性自动选择，默认推荐</span>
+                            </button>
+                            <button type="button" class="model-card" data-model="lexicon" role="radio" aria-checked="false">
+                                <span class="model-name"><i class="fas fa-book"></i> 词典模型</span>
+                                <span class="model-desc">基于情感词典的规则引擎，快速稳定</span>
+                            </button>
+                            <button type="button" class="model-card" data-model="lstm" role="radio" aria-checked="false">
+                                <span class="model-name"><i class="fas fa-network-wired"></i> LSTM 模型</span>
+                                <span class="model-desc">仅在 PyTorch 和训练模型就绪后可用</span>
+                            </button>
+                            <button type="button" class="model-card" data-model="hybrid" role="radio" aria-checked="false">
+                                <span class="model-name"><i class="fas fa-layer-group"></i> 混合模型</span>
+                                <span class="model-desc">LSTM 就绪时融合模型，未就绪时后端降级为词典</span>
+                            </button>
+                        </div>
+                    </details>
+                </div>
+                </div>
+
+                <div id="sentimentResult" class="result-section is-hidden">
+                    <div class="metrics-grid metrics-grid-4">
+                        <div class="stat-card sentiment-positive">
+                            <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                            <div class="stat-value" id="posCount">0</div>
+                            <div class="stat-label">正面</div>
+                        </div>
+                        <div class="stat-card sentiment-negative">
+                            <div class="stat-icon"><i class="fas fa-frown"></i></div>
+                            <div class="stat-value" id="negCount">0</div>
+                            <div class="stat-label">负面</div>
+                        </div>
+                        <div class="stat-card sentiment-neutral">
+                            <div class="stat-icon"><i class="fas fa-meh"></i></div>
+                            <div class="stat-value" id="neuCount">0</div>
+                            <div class="stat-label">中性</div>
+                        </div>
+                        <div class="stat-card sentiment-confidence">
+                            <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                            <div class="stat-value" id="avgConf">0</div>
+                            <div class="stat-label">平均置信度</div>
+                        </div>
+                    </div>
+                    <div class="chart-grid">
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>情感分布</h3></div>
+                            <div class="chart-container" id="sentimentPieChart"></div>
+                        </div>
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>情感数量对比</h3></div>
+                            <div class="chart-container" id="sentimentBarChart"></div>
+                        </div>
+                    </div>
+                    <div class="action-row">
+                        <button class="btn btn-primary" type="button" data-action="goToStep" data-step-target="5">
+                            下一步：主题分析 <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-panel" id="step5" data-title="主题分析" data-subtitle="自动发现评论中的高频主题，并结合情感结果查看主题倾向。">
+                <div class="workspace-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3><i class="fas fa-tags"></i> 主题分析</h3>
+                            <p>系统会按数据量自动选择主题数量。若 gensim 不可用，将降级为关键词聚类。</p>
+                        </div>
+                        <button class="btn btn-primary" type="button" id="btnTopic" data-action="runTopic">
+                            <i class="fas fa-play"></i> 自动主题分析
+                        </button>
+                    </div>
+                    <div class="auto-strategy-card" id="topicStrategyCard">
+                        <div class="strategy-icon"><i class="fas fa-diagram-project"></i></div>
+                        <div class="strategy-body">
+                            <span class="strategy-kicker">自动主题数</span>
+                            <strong id="topicStrategyTitle">等待数据预处理</strong>
+                            <p id="topicStrategyReason">上传并预处理后，系统将根据评论数量自动选择主题数。</p>
+                            <div class="strategy-tags">
+                                <span id="topicDataBucket">数据规模：-</span>
+                                <span id="topicCountPreview">主题数：-</span>
+                            </div>
+                        </div>
+                    </div>
+                    <details class="advanced-options">
+                        <summary>手动覆盖主题数量</summary>
+                        <label class="field-control short-field">
+                            <span>主题数量</span>
+                            <input type="number" class="form-control" id="topicCount" value="0" min="0" max="20">
+                            <small>0 表示继续使用自动选择</small>
+                        </label>
+                    </details>
+                </div>
+
+                <div id="topicResult" class="result-section is-hidden">
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>主题概览</h3></div>
+                        <div id="topicCards" class="topic-grid"></div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>主题情感分布</h3></div>
+                        <div class="chart-container" id="topicSentimentChart"></div>
+                    </div>
+                    <div class="action-row">
+                        <button class="btn btn-primary" type="button" data-action="goToStep" data-step-target="6">
+                            下一步：可视化 <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-panel" id="step6" data-title="数据可视化" data-subtitle="集中查看情感、主题、置信度、运营建议和评论明细。">
+                <div class="workspace-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3><i class="fas fa-chart-bar"></i> 数据可视化</h3>
+                            <p>综合分析结果展示。</p>
+                        </div>
+                        <button class="btn btn-primary" type="button" id="btnVisualize" data-action="loadVisualization">
+                            <i class="fas fa-sync"></i> 加载图表
+                        </button>
+                    </div>
+                </div>
+
+                <div id="visualContent" class="result-section is-hidden">
+                    <div class="chart-grid">
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>情感分布</h3></div>
+                            <div class="chart-container" id="visPieChart"></div>
+                        </div>
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>主题分布</h3></div>
+                            <div class="chart-container" id="visTopicBarChart"></div>
+                        </div>
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>置信度分布</h3></div>
+                            <div class="chart-container" id="visConfidenceChart"></div>
+                        </div>
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>各主题情感分布</h3></div>
+                            <div class="chart-container" id="visTopicSentimentChart"></div>
+                        </div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>高频词 TOP 50</h3></div>
+                        <div class="word-cloud" id="wordCloud"></div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>产品类别情感对比</h3></div>
+                        <div class="chart-container chart-wide" id="visCategorySentimentChart"></div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>模型评估摘要</h3></div>
+                        <div id="visModelMetricsTable" class="data-table-wrapper"></div>
+                    </div>
+                    <div class="insight-grid">
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>低置信度评论</h3></div>
+                            <div id="lowConfidenceTable" class="data-table-wrapper"></div>
+                        </div>
+                        <div class="workspace-panel">
+                            <div class="panel-heading compact"><h3>运营建议</h3></div>
+                            <div id="suggestionList"></div>
+                        </div>
+                    </div>
+                    <div class="workspace-panel">
+                        <div class="panel-heading compact"><h3>数据明细</h3></div>
+                        <div class="data-table-wrapper" id="dataDetailTable"></div>
+                        <div class="pagination-row">
+                            <button class="btn btn-sm btn-outline-primary" type="button" id="prevPageBtn" data-action="changePage" data-page-delta="-1">
+                                <i class="fas fa-chevron-left"></i> 上一页
+                            </button>
+                            <span id="pageInfo">第 1 页</span>
+                            <button class="btn btn-sm btn-outline-primary" type="button" id="nextPageBtn" data-action="changePage" data-page-delta="1">
+                                下一页 <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="action-row">
+                        <button class="btn btn-primary" type="button" data-action="goToStep" data-step-target="7">
+                            下一步：导出 <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-panel" id="step7" data-title="导出报告" data-subtitle="导出包含分析结果、主题、情感和模型指标的 Excel 报告。">
+                <div class="finish-panel">
+                    <div class="finish-icon"><i class="fas fa-check-circle"></i></div>
+                    <h3>分析完成</h3>
+                    <p>已处理 <strong id="totalProcessed">0</strong> 条评论数据，可以导出 Excel 报告。</p>
+                    <div class="action-row centered">
+                        <button class="btn btn-success btn-lg" type="button" data-action="exportData">
+                            <i class="fas fa-download"></i> 导出 Excel 报告
+                        </button>
+                        <button class="btn btn-outline-secondary btn-lg" type="button" data-action="goToStep" data-step-target="6">
+                            <i class="fas fa-chart-bar"></i> 查看可视化
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

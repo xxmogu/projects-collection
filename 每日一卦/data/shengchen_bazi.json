@@ -1,0 +1,631 @@
+{
+  "description": "生辰八字体系核心内容——天干地支、五行属性、十神关系",
+  "source": "传统命理学（子平八字）",
+  "total_categories": 4,
+  "categories": ["天干", "地支", "五行", "十神"],
+  "tiangan": {
+    "name": "十天干",
+    "description": "天干为天元之气，共十个。每干有阴阳之分和五行所属",
+    "items": [
+      {
+        "name": "甲",
+        "pinyin": "jiǎ",
+        "yin_yang": "阳",
+        "element": "木",
+        "nature": "栋梁之木，参天大树，刚健正直",
+        "direction": "东",
+        "season": "春",
+        "body_part": "头、胆",
+        "character": "正直仁德、有领导力、刚强不阿、上进心强"
+      },
+      {
+        "name": "乙",
+        "pinyin": "yǐ",
+        "yin_yang": "阴",
+        "element": "木",
+        "nature": "花草之木，藤萝柔韧，婉转灵活",
+        "direction": "东",
+        "season": "春",
+        "body_part": "颈、肝",
+        "character": "柔顺温和、灵活变通、有艺术气质、善于适应"
+      },
+      {
+        "name": "丙",
+        "pinyin": "bǐng",
+        "yin_yang": "阳",
+        "element": "火",
+        "nature": "太阳之火，光明炽热，普照万物",
+        "direction": "南",
+        "season": "夏",
+        "body_part": "肩、小肠",
+        "character": "热情开朗、光明磊落、慷慨大方、感染力强"
+      },
+      {
+        "name": "丁",
+        "pinyin": "dīng",
+        "yin_yang": "阴",
+        "element": "火",
+        "nature": "灯烛之火，星火之光，内敛持久",
+        "direction": "南",
+        "season": "夏",
+        "body_part": "心、心脏",
+        "character": "温柔细腻、心思缜密、有内涵、持之以恒"
+      },
+      {
+        "name": "戊",
+        "pinyin": "wù",
+        "yin_yang": "阳",
+        "element": "土",
+        "nature": "城墙之土，厚重稳定，承载万物",
+        "direction": "中央",
+        "season": "四季末",
+        "body_part": "肋、胃",
+        "character": "稳重诚信、包容宽厚、脚踏实地、可靠持久"
+      },
+      {
+        "name": "己",
+        "pinyin": "jǐ",
+        "yin_yang": "阴",
+        "element": "土",
+        "nature": "田园之土，温润滋养，生养万物",
+        "direction": "中央",
+        "season": "四季末",
+        "body_part": "腹、脾",
+        "character": "温和含蓄、善于谋划、细心周到、滋养他人"
+      },
+      {
+        "name": "庚",
+        "pinyin": "gēng",
+        "yin_yang": "阳",
+        "element": "金",
+        "nature": "斧钺之金，刚硬锋利，肃杀变革",
+        "direction": "西",
+        "season": "秋",
+        "body_part": "脐、大肠",
+        "character": "刚毅果决、讲义气、执行力强、不畏艰难"
+      },
+      {
+        "name": "辛",
+        "pinyin": "xīn",
+        "yin_yang": "阴",
+        "element": "金",
+        "nature": "首饰之金，珠玉精美，细致华贵",
+        "direction": "西",
+        "season": "秋",
+        "body_part": "股、肺",
+        "character": "精致细腻、追求完美、审美高雅、自尊心强"
+      },
+      {
+        "name": "壬",
+        "pinyin": "rén",
+        "yin_yang": "阳",
+        "element": "水",
+        "nature": "江河之水，奔流不息，浩瀚通达",
+        "direction": "北",
+        "season": "冬",
+        "body_part": "胫、膀胱",
+        "character": "智慧豁达、胸怀宽广、善于变通、流动性强"
+      },
+      {
+        "name": "癸",
+        "pinyin": "guǐ",
+        "yin_yang": "阴",
+        "element": "水",
+        "nature": "雨露之水，细润无声，渗透滋养",
+        "direction": "北",
+        "season": "冬",
+        "body_part": "足、肾",
+        "character": "温柔细腻、内敛深沉、洞察力强、直觉敏锐"
+      }
+    ],
+    "relationships": {
+      "合化": [
+        {"combination": "甲己合化土", "meaning": "中正之合，主诚信守约"},
+        {"combination": "乙庚合化金", "meaning": "仁义之合，主刚柔并济"},
+        {"combination": "丙辛合化水", "meaning": "威制之合，主威严与柔美结合"},
+        {"combination": "丁壬合化木", "meaning": "淫匿之合，主情感丰富缠绵"},
+        {"combination": "戊癸合化火", "meaning": "无情之合，主老少配或忘年之交"}
+      ],
+      "相冲": [
+        {"conflict": "甲庚冲", "meaning": "金木交战，刚强对抗"},
+        {"conflict": "乙辛冲", "meaning": "金木相克，柔韧与锋锐相争"},
+        {"conflict": "丙壬冲", "meaning": "水火相激，光明与智慧冲突"},
+        {"conflict": "丁癸冲", "meaning": "水火暗斗，内敛之火与阴柔之水"},
+        {"conflict": "戊己不冲", "meaning": "土性中和，戊己无冲"}
+      ]
+    }
+  },
+  "dizhi": {
+    "name": "十二地支",
+    "description": "地支为地元之气，共十二个。每支有阴阳之分、五行所属、藏干及生肖对应",
+    "items": [
+      {
+        "name": "子",
+        "pinyin": "zǐ",
+        "yin_yang": "阳",
+        "element": "水",
+        "zodiac": "鼠",
+        "month": "十一月",
+        "hour": "23:00-01:00（子时）",
+        "direction": "正北",
+        "season": "冬",
+        "hidden_stems": ["癸"],
+        "nature": "阳水之源，万物滋始",
+        "character": "聪慧机敏、适应力强、善于变通"
+      },
+      {
+        "name": "丑",
+        "pinyin": "chǒu",
+        "yin_yang": "阴",
+        "element": "土",
+        "zodiac": "牛",
+        "month": "十二月",
+        "hour": "01:00-03:00（丑时）",
+        "direction": "东北偏北",
+        "season": "冬",
+        "hidden_stems": ["己", "癸", "辛"],
+        "nature": "湿土藏金，库藏丰富",
+        "character": "勤劳踏实、稳重执着、默默耕耘"
+      },
+      {
+        "name": "寅",
+        "pinyin": "yín",
+        "yin_yang": "阳",
+        "element": "木",
+        "zodiac": "虎",
+        "month": "正月",
+        "hour": "03:00-05:00（寅时）",
+        "direction": "东北偏东",
+        "season": "春",
+        "hidden_stems": ["甲", "丙", "戊"],
+        "nature": "初生之木，生机勃发",
+        "character": "勇敢果断、有领导力、开拓进取"
+      },
+      {
+        "name": "卯",
+        "pinyin": "mǎo",
+        "yin_yang": "阴",
+        "element": "木",
+        "zodiac": "兔",
+        "month": "二月",
+        "hour": "05:00-07:00（卯时）",
+        "direction": "正东",
+        "season": "春",
+        "hidden_stems": ["乙"],
+        "nature": "花草繁茂，柔美生长",
+        "character": "温和优雅、心思细腻、善解人意"
+      },
+      {
+        "name": "辰",
+        "pinyin": "chén",
+        "yin_yang": "阳",
+        "element": "土",
+        "zodiac": "龙",
+        "month": "三月",
+        "hour": "07:00-09:00（辰时）",
+        "direction": "东南偏东",
+        "season": "春",
+        "hidden_stems": ["戊", "乙", "癸"],
+        "nature": "湿土水库，万物之库",
+        "character": "志向远大、气度不凡、领导魅力"
+      },
+      {
+        "name": "巳",
+        "pinyin": "sì",
+        "yin_yang": "阴",
+        "element": "火",
+        "zodiac": "蛇",
+        "month": "四月",
+        "hour": "09:00-11:00（巳时）",
+        "direction": "东南偏南",
+        "season": "夏",
+        "hidden_stems": ["丙", "戊", "庚"],
+        "nature": "烈火之始，热情上升",
+        "character": "智慧深沉、神秘内敛、洞察力强"
+      },
+      {
+        "name": "午",
+        "pinyin": "wǔ",
+        "yin_yang": "阳",
+        "element": "火",
+        "zodiac": "马",
+        "month": "五月",
+        "hour": "11:00-13:00（午时）",
+        "direction": "正南",
+        "season": "夏",
+        "hidden_stems": ["丁", "己"],
+        "nature": "烈火当空，光明鼎盛",
+        "character": "热情奔放、光明磊落、行动力强"
+      },
+      {
+        "name": "未",
+        "pinyin": "wèi",
+        "yin_yang": "阴",
+        "element": "土",
+        "zodiac": "羊",
+        "month": "六月",
+        "hour": "13:00-15:00（未时）",
+        "direction": "西南偏南",
+        "season": "夏",
+        "hidden_stems": ["己", "丁", "乙"],
+        "nature": "燥土木库，温暖收藏",
+        "character": "温顺善良、有艺术感、重情重义"
+      },
+      {
+        "name": "申",
+        "pinyin": "shēn",
+        "yin_yang": "阳",
+        "element": "金",
+        "zodiac": "猴",
+        "month": "七月",
+        "hour": "15:00-17:00（申时）",
+        "direction": "西南偏西",
+        "season": "秋",
+        "hidden_stems": ["庚", "壬", "戊"],
+        "nature": "肃杀之金，变革有力",
+        "character": "聪明灵活、机变多谋、善于交际"
+      },
+      {
+        "name": "酉",
+        "pinyin": "yǒu",
+        "yin_yang": "阴",
+        "element": "金",
+        "zodiac": "鸡",
+        "month": "八月",
+        "hour": "17:00-19:00（酉时）",
+        "direction": "正西",
+        "season": "秋",
+        "hidden_stems": ["辛"],
+        "nature": "精金利器，璀璨锋利",
+        "character": "细致谨慎、追求完美、自尊心强"
+      },
+      {
+        "name": "戌",
+        "pinyin": "xū",
+        "yin_yang": "阳",
+        "element": "土",
+        "zodiac": "狗",
+        "month": "九月",
+        "hour": "19:00-21:00（戌时）",
+        "direction": "西北偏西",
+        "season": "秋",
+        "hidden_stems": ["戊", "辛", "丁"],
+        "nature": "燥土火库，忠诚守护",
+        "character": "忠诚可靠、正直不阿、责任心强"
+      },
+      {
+        "name": "亥",
+        "pinyin": "hài",
+        "yin_yang": "阴",
+        "element": "水",
+        "zodiac": "猪",
+        "month": "十月",
+        "hour": "21:00-23:00（亥时）",
+        "direction": "西北偏北",
+        "season": "冬",
+        "hidden_stems": ["壬", "甲"],
+        "nature": "寒水木根，包容滋养",
+        "character": "豁达宽厚、心地善良、知足常乐"
+      }
+    ],
+    "relationships": {
+      "六合": [
+        {"pair": "子丑合", "element_result": "化土", "meaning": "阴阳初始之合"},
+        {"pair": "寅亥合", "element_result": "化木", "meaning": "生长滋养之合"},
+        {"pair": "卯戌合", "element_result": "化火", "meaning": "柔刚融合之合"},
+        {"pair": "辰酉合", "element_result": "化金", "meaning": "龙凤呈祥之合"},
+        {"pair": "巳申合", "element_result": "化水", "meaning": "刑中有合之合"},
+        {"pair": "午未合", "element_result": "化土", "meaning": "日月同辉之合"}
+      ],
+      "三合局": [
+        {"group": "申子辰", "element": "水局", "meaning": "长生、帝旺、墓库，合为水局"},
+        {"group": "亥卯未", "element": "木局", "meaning": "长生、帝旺、墓库，合为木局"},
+        {"group": "寅午戌", "element": "火局", "meaning": "长生、帝旺、墓库，合为火局"},
+        {"group": "巳酉丑", "element": "金局", "meaning": "长生、帝旺、墓库，合为金局"}
+      ],
+      "六冲": [
+        {"pair": "子午冲", "meaning": "水火相冲，阴阳极点之冲"},
+        {"pair": "丑未冲", "meaning": "土土相冲，墓库之冲"},
+        {"pair": "寅申冲", "meaning": "金木相冲，驿马之冲"},
+        {"pair": "卯酉冲", "meaning": "金木相冲，门户之冲"},
+        {"pair": "辰戌冲", "meaning": "土土相冲，天罗地网之冲"},
+        {"pair": "巳亥冲", "meaning": "水火相冲，驿马之冲"}
+      ],
+      "六害": [
+        {"pair": "子未害", "meaning": "子未相害，水克土"},
+        {"pair": "丑午害", "meaning": "丑午相害，燥湿不调"},
+        {"pair": "寅巳害", "meaning": "寅巳相害，木火相刑"},
+        {"pair": "卯辰害", "meaning": "卯辰相害，木克土"},
+        {"pair": "申亥害", "meaning": "申亥相害，金生水过"},
+        {"pair": "酉戌害", "meaning": "酉戌相害，金埋于土"}
+      ]
+    }
+  },
+  "wuxing": {
+    "name": "五行",
+    "description": "五行即金木水火土五种基本元素，是八字命理的核心基础",
+    "items": [
+      {
+        "name": "金",
+        "pinyin": "jīn",
+        "yin_yang_tendency": "阴",
+        "nature": "从革——肃杀、收敛、变革",
+        "direction": "西",
+        "season": "秋",
+        "color": "白",
+        "taste": "辛",
+        "organ_yin": "肺",
+        "organ_yang": "大肠",
+        "emotion": "悲",
+        "virtue": "义",
+        "traits": "刚毅果断、讲义气、重情面、自尊心强、有决断力；负面为冷酷、苛刻、好斗",
+        "generates": "水（金生水）",
+        "overcomes": "木（金克木）",
+        "generated_by": "土（土生金）",
+        "overcome_by": "火（火克金）"
+      },
+      {
+        "name": "木",
+        "pinyin": "mù",
+        "yin_yang_tendency": "阳",
+        "nature": "曲直——生长、条达、舒展",
+        "direction": "东",
+        "season": "春",
+        "color": "青",
+        "taste": "酸",
+        "organ_yin": "肝",
+        "organ_yang": "胆",
+        "emotion": "怒",
+        "virtue": "仁",
+        "traits": "仁爱善良、有同情心、积极向上、不断成长；负面为固执、易怒、缺乏变通",
+        "generates": "火（木生火）",
+        "overcomes": "土（木克土）",
+        "generated_by": "水（水生木）",
+        "overcome_by": "金（金克木）"
+      },
+      {
+        "name": "水",
+        "pinyin": "shuǐ",
+        "yin_yang_tendency": "阴",
+        "nature": "润下——滋润、向下、流动",
+        "direction": "北",
+        "season": "冬",
+        "color": "黑",
+        "taste": "咸",
+        "organ_yin": "肾",
+        "organ_yang": "膀胱",
+        "emotion": "恐",
+        "virtue": "智",
+        "traits": "聪明智慧、灵活变通、洞察力强、善于谋划；负面为多疑、善变、情绪化",
+        "generates": "木（水生木）",
+        "overcomes": "火（水克火）",
+        "generated_by": "金（金生水）",
+        "overcome_by": "土（土克水）"
+      },
+      {
+        "name": "火",
+        "pinyin": "huǒ",
+        "yin_yang_tendency": "阳",
+        "nature": "炎上——温热、上升、光明",
+        "direction": "南",
+        "season": "夏",
+        "color": "赤",
+        "taste": "苦",
+        "organ_yin": "心",
+        "organ_yang": "小肠",
+        "emotion": "喜",
+        "virtue": "礼",
+        "traits": "热情开朗、积极乐观、慷慨大方、感染力强；负面为急躁冲动、不耐烦、爱炫耀",
+        "generates": "土（火生土）",
+        "overcomes": "金（火克金）",
+        "generated_by": "木（木生火）",
+        "overcome_by": "水（水克火）"
+      },
+      {
+        "name": "土",
+        "pinyin": "tǔ",
+        "yin_yang_tendency": "中性",
+        "nature": "稼穑——承载、生化、收获",
+        "direction": "中央",
+        "season": "四季末（每个季节最后十八天）",
+        "color": "黄",
+        "taste": "甘",
+        "organ_yin": "脾",
+        "organ_yang": "胃",
+        "emotion": "思",
+        "virtue": "信",
+        "traits": "诚信稳重、包容厚道、踏实可靠、善理财；负面为固执保守、缺乏变通、多虑",
+        "generates": "金（土生金）",
+        "overcomes": "水（土克水）",
+        "generated_by": "火（火生土）",
+        "overcome_by": "木（木克土）"
+      }
+    ],
+    "cycles": {
+      "generating_cycle": {
+        "name": "相生（五行相生）",
+        "description": "相互资生、促进和助长的关系，形成一个循环：木→火→土→金→水→木",
+        "sequence": [
+          {"from": "木", "to": "火", "meaning": "木生火——木可燃烧生火"},
+          {"from": "火", "to": "土", "meaning": "火生土——火焚万物化为灰土"},
+          {"from": "土", "to": "金", "meaning": "土生金——土中蕴藏金属矿物"},
+          {"from": "金", "to": "水", "meaning": "金生水——金属可熔化变为流体，或金属凝结水珠"},
+          {"from": "水", "to": "木", "meaning": "水生木——水润万物滋养木之生长"}
+        ]
+      },
+      "overcoming_cycle": {
+        "name": "相克（五行相克）",
+        "description": "相互制约、克制和抑制的关系，形成一个循环：木→土→水→火→金→木",
+        "sequence": [
+          {"from": "木", "to": "土", "meaning": "木克土——树木根系深入土壤"},
+          {"from": "土", "to": "水", "meaning": "土克水——土堤能阻挡水流"},
+          {"from": "水", "to": "火", "meaning": "水克火——水能熄灭火焰"},
+          {"from": "火", "to": "金", "meaning": "火克金——烈火能熔化金属"},
+          {"from": "金", "to": "木", "meaning": "金克木——金属斧锯可砍伐木材"}
+        ]
+      },
+      "overacting_cycle": {
+        "name": "相乘（五行相乘）",
+        "description": "相克太过，克者过强或被克者过弱导致的病态克制"
+      },
+      "insulting_cycle": {
+        "name": "相侮（五行相侮）",
+        "description": "反克，被克者反过来克制克者。如木本被金克，若木过强而金过弱则木反侮金"
+      }
+    }
+  },
+  "shishen": {
+    "name": "十神",
+    "description": "十神是日干（日主）与其他天干地支的生克比和关系，共十种，分为五组正偏",
+    "day_master_relation": "以日干（日主/命主）为'我'，根据其他干支与日干的关系确定十神",
+    "items": [
+      {
+        "name": "比肩",
+        "pinyin": "bǐ jiān",
+        "category": "同我",
+        "yin_yang_relation": "同阴阳（如甲见甲、乙见乙）",
+        "element_relation": "五行相同",
+        "symbolism": "兄弟、姐妹、同事、朋友、平等竞争对手",
+        "positive_meaning": "自立自强、独立自主、性格坚定、人缘好、有同辈助力",
+        "negative_meaning": "争财夺利、自我中心、刚愎自用、兄弟不和、竞争失利",
+        "life_aspects": "代表手足情谊、同辈关系、合作与竞争、自身能力"
+      },
+      {
+        "name": "劫财",
+        "pinyin": "jié cái",
+        "category": "同我",
+        "yin_yang_relation": "异阴阳（如甲见乙、乙见甲）",
+        "element_relation": "五行相同",
+        "symbolism": "异性兄弟姐妹、朋友、合作伙伴、竞争者",
+        "positive_meaning": "社交能力强、重情重义、有号召力、合作共赢",
+        "negative_meaning": "破财耗散、冲动鲁莽、容易被朋友拖累、财来财去",
+        "life_aspects": "代表破财风险、朋友义气、合伙事宜、竞争关系"
+      },
+      {
+        "name": "食神",
+        "pinyin": "shí shén",
+        "category": "我生",
+        "yin_yang_relation": "同阴阳（如甲见丙、乙见丁）",
+        "element_relation": "我生之物且同阴阳",
+        "symbolism": "食禄、福气、口福、艺术才华、子孙",
+        "positive_meaning": "福气深厚、温文尔雅、才华横溢、善于表达、有口福、子女贤孝",
+        "negative_meaning": "贪图享乐、好逸恶劳、过于安逸懈怠、理想不切实际",
+        "life_aspects": "代表福禄享受、艺术天赋、口才表达、养生、子女晚辈"
+      },
+      {
+        "name": "伤官",
+        "pinyin": "shāng guān",
+        "category": "我生",
+        "yin_yang_relation": "异阴阳（如甲见丁、乙见丙）",
+        "element_relation": "我生之物且异阴阳",
+        "symbolism": "才华横溢、恃才傲物、创新突破、反叛传统",
+        "positive_meaning": "聪明绝顶、才华横溢、创造力强、敢于创新、不拘一格",
+        "negative_meaning": "目中无人、言语伤人、不服管制、惹是生非、感情用事",
+        "life_aspects": "代表才华表现、创新能力、叛逆精神、口舌是非、女性子女"
+      },
+      {
+        "name": "正财",
+        "pinyin": "zhèng cái",
+        "category": "我克",
+        "yin_yang_relation": "异阴阳（如甲见己、乙见戊）",
+        "element_relation": "被我克之物且异阴阳",
+        "symbolism": "正当收入、合法财产、妻子（男命）、稳定财富",
+        "positive_meaning": "勤俭持家、理财有方、收入稳定、诚实经营、重视家庭",
+        "negative_meaning": "过于看重钱财、吝啬小气、为财所困、因财失义",
+        "life_aspects": "代表正当财富来源、工资收入、勤俭节约、男命妻缘"
+      },
+      {
+        "name": "偏财",
+        "pinyin": "piān cái",
+        "category": "我克",
+        "yin_yang_relation": "同阴阳（如甲见戊、乙见己）",
+        "element_relation": "被我克之物且同阴阳",
+        "symbolism": "意外之财、投资投机、父亲、情人（男命）、流动财富",
+        "positive_meaning": "慷慨大方、善于投资、赚钱有方、出手阔绰、财路广阔",
+        "negative_meaning": "挥霍无度、投机取巧、好赌冒险、财富不稳、为财所累",
+        "life_aspects": "代表意外财富、投资收益、经商头脑、男命妾缘、父缘"
+      },
+      {
+        "name": "正官",
+        "pinyin": "zhèng guān",
+        "category": "克我",
+        "yin_yang_relation": "异阴阳（如甲见辛、乙见庚）",
+        "element_relation": "克我之物且异阴阳",
+        "symbolism": "法律规章、政府官职、上司领导、丈夫（女命）、社会名誉",
+        "positive_meaning": "正直守法、品行端正、有领导才能、获得官方认可、贵人相助",
+        "negative_meaning": "过于保守、畏首畏尾、压力过大、被规章制度束缚",
+        "life_aspects": "代表官运仕途、法律事务、女命夫缘、社会地位、规章制度"
+      },
+      {
+        "name": "七杀",
+        "pinyin": "qī shā",
+        "category": "克我",
+        "yin_yang_relation": "同阴阳（如甲见庚、乙见辛）",
+        "element_relation": "克我之物且同阴阳（无制为杀有制为偏官）",
+        "symbolism": "威严、武力、军警、敌对势力、小人是非、挑战压力",
+        "positive_meaning": "威严果断、魄力超群、敢于冒险、有威慑力、克服一切障碍",
+        "negative_meaning": "压力巨大、招小人是非、脾气暴躁、暴力倾向、困苦磨难",
+        "life_aspects": "代表挑战与压力、权威与魄力、危险与机遇并存之事"
+      },
+      {
+        "name": "正印",
+        "pinyin": "zhèng yìn",
+        "category": "生我",
+        "yin_yang_relation": "异阴阳（如甲见癸、乙见壬）",
+        "element_relation": "生我之物且异阴阳",
+        "symbolism": "母亲、长辈庇护、学识文凭、名誉、慈爱",
+        "positive_meaning": "心地仁慈、学识深厚、获长辈相助、有贵人缘分、学业有成",
+        "negative_meaning": "过于依赖、缺乏主见、懒散懈怠、空想多而实做少",
+        "life_aspects": "代表学业文凭、母亲长辈、贵人相助、名声荣誉、滋养之力"
+      },
+      {
+        "name": "偏印",
+        "pinyin": "piān yìn",
+        "category": "生我",
+        "yin_yang_relation": "同阴阳（如甲见壬、乙见癸）",
+        "element_relation": "生我之物且同阴阳",
+        "symbolism": "继母、特殊技能、偏门学问、悟性、宗教玄学",
+        "positive_meaning": "悟性极高、精于特殊技艺、思想深刻、有宗教玄学缘分、独特思维",
+        "negative_meaning": "孤僻怪异、冷漠寡情、好走偏门、精神紧张、疑心过重",
+        "life_aspects": "代表特殊才能、神秘学问、继母关系、独特思维方式"
+      }
+    ],
+    "generation_rules": {
+      "description": "十神根据日元与其他天干的关系而确定",
+      "rules": [
+        {"if_relation": "同五行、同阴阳", "result": "比肩"},
+        {"if_relation": "同五行、异阴阳", "result": "劫财"},
+        {"if_relation": "生我、同阴阳", "result": "偏印"},
+        {"if_relation": "生我、异阴阳", "result": "正印"},
+        {"if_relation": "我生、同阴阳", "result": "食神"},
+        {"if_relation": "我生、异阴阳", "result": "伤官"},
+        {"if_relation": "克我、同阴阳", "result": "七杀"},
+        {"if_relation": "克我、异阴阳", "result": "正官"},
+        {"if_relation": "我克、同阴阳", "result": "偏财"},
+        {"if_relation": "我克、异阴阳", "result": "正财"}
+      ]
+    }
+  },
+  "bazi_basics": {
+    "four_pillars": {
+      "name": "四柱",
+      "description": "根据出生年月日时排出年柱、月柱、日柱、时柱，共四柱八字",
+      "pillars": [
+        {"name": "年柱", "stem": "年干", "branch": "年支", "represents": "祖上、父母、早年运势"},
+        {"name": "月柱", "stem": "月干", "branch": "月支", "represents": "父母、兄弟、青年运势"},
+        {"name": "日柱", "stem": "日干（日主）", "branch": "日支", "represents": "自身、配偶、中年运势"},
+        {"name": "时柱", "stem": "时干", "branch": "时支", "represents": "子女、晚年运势、结局"}
+      ]
+    },
+    "day_master_analysis": {
+      "description": "日干（日主）为八字的核心，代表命主本人",
+      "strength_factors": ["月令得令与否", "透干通根情况", "生扶克制关系", "五行旺衰平衡"],
+      "balance_principle": "中和为贵——八字贵在五行平衡流通，旺者宜泄宜克，弱者宜生宜扶"
+    },
+    "great_luck": {
+      "name": "大运",
+      "description": "每十年一步大运，男性阳年出生顺排、阴年出生逆排（女性反之），从月柱起排",
+      "calculation": "阳男阴女顺行，阴男阳女逆行，起运岁数根据节气远近推算"
+    }
+  }
+}

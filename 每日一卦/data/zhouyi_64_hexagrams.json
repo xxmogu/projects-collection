@@ -1,0 +1,3532 @@
+{
+  "description": "周易六十四卦说明",
+  "source": "《周易》(易经)",
+  "total": 64,
+  "hexagrams": [
+    {
+      "index": 1,
+      "name": "乾",
+      "pinyin": "qián",
+      "name_cn": "乾为天",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "乾(天)",
+      "binary": "111111",
+      "judgment": "元亨利贞",
+      "judgment_cn": "大亨通，利于坚守正道",
+      "image": "天行健，君子以自强不息",
+      "image_cn": "天道运行刚健有力，君子应当效法天道，自强不息",
+      "attribute": "创造、刚健、主动、天道、父亲、领导",
+      "element": "金/天",
+      "direction": "西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：潜龙勿用",
+          "explanation": "龙潜藏于深渊，不宜施展。事物初生，力量尚弱，当隐忍待时，积蓄力量。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：见龙在田，利见大人",
+          "explanation": "龙出现在田野上，利于拜见德高望重之人。才能初显，得遇贵人提携之象。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：君子终日乾乾，夕惕若厉，无咎",
+          "explanation": "君子终日勤奋不懈，夜晚仍警惕如临危险，则无过错。处于上升期需时刻谨慎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：或跃在渊，无咎",
+          "explanation": "龙或腾跃或潜渊，进退自如，无过错。面临关键抉择，审时度势则可无恙。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：飞龙在天，利见大人",
+          "explanation": "龙飞翔于天空，利于拜见大人物。事业达到巅峰，大展宏图之象。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：亢龙有悔",
+          "explanation": "龙飞得太高，必有悔恨。事物发展到极点必然转向反面，盈不可久。"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "name": "坤",
+      "pinyin": "kūn",
+      "name_cn": "坤为地",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "坤(地)",
+      "binary": "000000",
+      "judgment": "元亨，利牝马之贞",
+      "judgment_cn": "大亨通，利于像母马一样柔顺坚守",
+      "image": "地势坤，君子以厚德载物",
+      "image_cn": "大地宽厚承载万物，君子应当以深厚的德行包容承载",
+      "attribute": "柔顺、包容、承载、大地、母亲、臣服",
+      "element": "土/地",
+      "direction": "西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：履霜，坚冰至",
+          "explanation": "踩到霜，就知道坚冰即将到来。见微知著，从细微征兆预知事物发展。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：直方大，不习无不利",
+          "explanation": "正直、端方、博大，不刻意修习也无所不利。顺其自然，德行自然流露。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：含章可贞，或从王事，无成有终",
+          "explanation": "内含美质而可守正，或辅佐君王，虽无大的成就却有好的结果。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：括囊，无咎无誉",
+          "explanation": "束紧口袋，无过错也无赞誉。谨言慎行，收敛锋芒，明哲保身。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：黄裳，元吉",
+          "explanation": "穿黄色下裳，大吉。居中守柔，以谦下之德居尊位。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：龙战于野，其血玄黄",
+          "explanation": "龙在野外争斗，流出青黄之血。阴极阳生，柔极则争，天地交合之象。"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "name": "屯",
+      "pinyin": "zhūn",
+      "name_cn": "水雷屯",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "震(雷)",
+      "binary": "010001",
+      "judgment": "元亨利贞，勿用有攸往，利建侯",
+      "judgment_cn": "创始艰难，不宜轻举妄动，利于建立根基",
+      "image": "云雷屯，君子以经纶",
+      "image_cn": "云雷交加初创之象，君子应当经营筹划",
+      "attribute": "初生、艰难、创始、萌芽、屯积",
+      "element": "水/雷",
+      "direction": "北/东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：磐桓，利居贞，利建侯",
+          "explanation": "徘徊难进，利于安居守正，利于建立根基。创始之初宜稳不宜急。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：屯如邅如，乘马班如。匪寇婚媾，女子贞不字，十年乃字",
+          "explanation": "艰难徘徊，骑马回旋不进。来者非寇乃是求婚，女子守贞不嫁，十年后方嫁。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：即鹿无虞，惟入于林中，君子几不如舍，往吝",
+          "explanation": "追鹿无虞人引导，只会迷入深林。君子见机舍去，强行前往将有憾惜。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：乘马班如，求婚媾，往吉，无不利",
+          "explanation": "骑马回旋，去求婚则吉祥，无所不利。抓住机遇勇敢前行。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：屯其膏，小贞吉，大贞凶",
+          "explanation": "屯积恩泽未广施，小事守正则吉，大事守正则凶。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：乘马班如，泣血涟如",
+          "explanation": "骑马徘徊不进，泣血涟涟。穷途末路，悲伤不已。"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "name": "蒙",
+      "pinyin": "méng",
+      "name_cn": "山水蒙",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "坎(水)",
+      "binary": "100010",
+      "judgment": "亨。匪我求童蒙，童蒙求我",
+      "judgment_cn": "亨通。不是我去求蒙昧之人，而是蒙昧之人来求教于我",
+      "image": "山下出泉蒙，君子以果行育德",
+      "image_cn": "山下涌出泉水启蒙之象，君子应当果断行动以培育德行",
+      "attribute": "蒙昧、启蒙、教育、幼稚、启发",
+      "element": "土/水",
+      "direction": "东北/北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：发蒙，利用刑人，用说桎梏，以往吝",
+          "explanation": "启发蒙昧，利于用典型示警，脱去枷锁。操之过急则有憾惜。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：包蒙，吉。纳妇，吉。子克家",
+          "explanation": "包容蒙昧者，吉祥。娶妻吉祥。儿子能持家。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：勿用取女，见金夫，不有躬，无攸利",
+          "explanation": "不要娶这个女子，她见有钱男子便失身，娶之无利。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：困蒙，吝",
+          "explanation": "困于蒙昧之中，有遗憾。独居无师友，陷入蒙昧困境。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：童蒙，吉",
+          "explanation": "幼童之蒙昧，吉祥。以谦逊纯真之心求教，可得吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：击蒙，不利为寇，利御寇",
+          "explanation": "击打蒙昧，不宜做盗寇，利于抵御盗寇。教育不可过激。"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "name": "需",
+      "pinyin": "xū",
+      "name_cn": "水天需",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "乾(天)",
+      "binary": "010111",
+      "judgment": "有孚，光亨，贞吉，利涉大川",
+      "judgment_cn": "有诚信则光大亨通，坚守正道则吉，利于渡过大河",
+      "image": "云上于天需，君子以饮食宴乐",
+      "image_cn": "云在天上等待降雨之象，君子应当饮食宴乐以待时机",
+      "attribute": "等待、需求、时机、忍耐、供养",
+      "element": "水/天",
+      "direction": "北/西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：需于郊，利用恒，无咎",
+          "explanation": "在郊外等待，利于保持恒心，无过错。远险以待，不急不躁。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：需于沙，小有言，终吉",
+          "explanation": "在沙滩上等待，虽有小口舌之争，终获吉祥。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：需于泥，致寇至",
+          "explanation": "在泥泞中等待，招致敌寇。处境危险，需慎重行事。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：需于血，出自穴",
+          "explanation": "在血泊中等待，从洞穴中逃出。险境中须冷静应对。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：需于酒食，贞吉",
+          "explanation": "以酒食款待等待，守正则吉。从容以待，时机成熟方可行动。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：入于穴，有不速之客三人来，敬之终吉",
+          "explanation": "陷入洞穴，有三个不速之客到来，恭敬对待终获吉祥。"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "name": "讼",
+      "pinyin": "sòng",
+      "name_cn": "天水讼",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "坎(水)",
+      "binary": "111010",
+      "judgment": "有孚窒惕，中吉，终凶",
+      "judgment_cn": "诚信受阻需警惕，中途知止则吉，争讼到底则凶",
+      "image": "天与水违行讼，君子以作事谋始",
+      "image_cn": "天与水背道而驰之象，君子做事应当从开始就周密谋划",
+      "attribute": "争讼、矛盾、冲突、诉讼、辩驳",
+      "element": "天/水",
+      "direction": "西北/北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：不永所事，小有言，终吉",
+          "explanation": "不长久纠缠于争讼，虽有小口舌，最终吉祥。及时止讼为贵。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：不克讼，归而逋，其邑人三百户，无眚",
+          "explanation": "争讼不胜，归来逃避，邑中三百户人家，无灾祸。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：食旧德，贞厉，终吉。或从王事，无成",
+          "explanation": "享受祖上旧德，守正虽有危厉终获吉祥。跟从君王做事，不可居功。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：不克讼，复即命，渝安贞，吉",
+          "explanation": "争讼不胜，返回顺应天命，改变心态安守正道，吉祥。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：讼，元吉",
+          "explanation": "裁决争讼，大吉。以中正之德处理纷争，最为吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：或锡之鞶带，终朝三褫之",
+          "explanation": "或许被赐予官服腰带，但一天之内被三次夺去。靠争讼所得终不可靠。"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "name": "师",
+      "pinyin": "shī",
+      "name_cn": "地水师",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "坎(水)",
+      "binary": "000010",
+      "judgment": "贞，丈人吉，无咎",
+      "judgment_cn": "坚守正道，德高望重者统帅则吉，无过错",
+      "image": "地中有水师，君子以容民畜众",
+      "image_cn": "地中藏水军队之象，君子应当容纳民众畜养众人",
+      "attribute": "军队、战争、统帅、集体、组织",
+      "element": "土/水",
+      "direction": "西南/北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：师出以律，否臧凶",
+          "explanation": "军队出动必须有纪律约束，失去法度则凶险。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：在师中，吉，无咎，王三锡命",
+          "explanation": "在军队中统帅得宜，吉祥无咎，君王再三赐命嘉奖。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：师或舆尸，凶",
+          "explanation": "军队可能载尸而归，凶险。出师不利，损失惨重。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：师左次，无咎",
+          "explanation": "军队暂且退驻，无过错。知进退则无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：田有禽，利执言，无咎。长子帅师，弟子舆尸，贞凶",
+          "explanation": "田地有禽兽，利于捕猎进言。长子统军则吉，次子统军则凶。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：大君有命，开国承家，小人勿用",
+          "explanation": "君王论功行赏，封国建家。小人不可重用。"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "name": "比",
+      "pinyin": "bǐ",
+      "name_cn": "水地比",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "坤(地)",
+      "binary": "010000",
+      "judgment": "吉。原筮，元永贞，无咎",
+      "judgment_cn": "吉祥。推究考察，长久坚守正道则无咎",
+      "image": "地上有水比，先王以建万国亲诸侯",
+      "image_cn": "地上有水亲密之象，先王以此建立万国亲近诸侯",
+      "attribute": "亲附、团结、辅助、比较、亲近",
+      "element": "水/土",
+      "direction": "北/西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：有孚比之，无咎。有孚盈缶，终来有它，吉",
+          "explanation": "以诚信去亲附，无咎。诚信如满罐之水，终有意外之吉。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：比之自内，贞吉",
+          "explanation": "从内部发自真心地亲附，守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：比之匪人",
+          "explanation": "亲近了不该亲近的人。交友不慎，所托非人。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：外比之，贞吉",
+          "explanation": "向外亲附贤者，守正则吉。择善而从。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：显比，王用三驱，失前禽。邑人不诫，吉",
+          "explanation": "光明正大地亲附，如王狩猎三面驱围网开一面。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：比之无首，凶",
+          "explanation": "亲附却没有好的开始（无首领），凶险。"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "name": "小畜",
+      "pinyin": "xiǎo xù",
+      "name_cn": "风天小畜",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "乾(天)",
+      "binary": "110111",
+      "judgment": "亨。密云不雨，自我西郊",
+      "judgment_cn": "亨通。乌云密布尚未下雨，从我西郊而来",
+      "image": "风行天上小畜，君子以懿文德",
+      "image_cn": "风行天上小有积蓄之象，君子应当修养文明德行",
+      "attribute": "小有积蓄、酝酿、待发、积累、渐成",
+      "element": "木/天",
+      "direction": "东南/西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：复自道，何其咎，吉",
+          "explanation": "回归自己的正道，有何过错？吉祥。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：牵复，吉",
+          "explanation": "被牵引着返回正道，吉祥。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：舆说辐，夫妻反目",
+          "explanation": "车轮脱开辐条，夫妻反目不和。积蓄不足时强行则生矛盾。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：有孚，血去惕出，无咎",
+          "explanation": "有诚信，远离血光之灾和忧惧，无过错。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：有孚挛如，富以其邻",
+          "explanation": "以诚信相系，与邻居共享财富。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：既雨既处，尚德载。妇贞厉，月几望，君子征凶",
+          "explanation": "已雨已止，德可承载。妇守正有危，月将满盈，君子出征则凶。"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "name": "履",
+      "pinyin": "lǚ",
+      "name_cn": "天泽履",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "兑(泽)",
+      "binary": "111011",
+      "judgment": "履虎尾，不咥人，亨",
+      "judgment_cn": "踩在虎尾上而虎不咬人，亨通",
+      "image": "上天下泽履，君子以辨上下定民志",
+      "image_cn": "天在上泽在下履礼之象，君子应当分辨上下以安定民心",
+      "attribute": "履行、实践、礼节、谨慎、行动",
+      "element": "天/金",
+      "direction": "西北/西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：素履，往无咎",
+          "explanation": "以朴素真诚之心践行，前往无过错。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：履道坦坦，幽人贞吉",
+          "explanation": "践行之路平坦宽阔，隐士守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：眇能视，跛能履，履虎尾，咥人，凶。武人为于大君",
+          "explanation": "独眼强视，跛足强行，踩虎尾被咬。有勇无谋者当政则凶。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：履虎尾，愬愬，终吉",
+          "explanation": "踩虎尾而恐惧戒慎，最终吉祥。临危知惧则化险为夷。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：夬履，贞厉",
+          "explanation": "果断践行，虽守正亦有危险。至尊之位不可专断独行。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：视履考祥，其旋元吉",
+          "explanation": "回顾走过的路考察吉凶，返璞归真则大吉。"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "name": "泰",
+      "pinyin": "tài",
+      "name_cn": "地天泰",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "乾(天)",
+      "binary": "000111",
+      "judgment": "小往大来，吉亨",
+      "judgment_cn": "小的逝去大的到来，吉祥亨通",
+      "image": "天地交泰，后以财成天地之道，辅相天地之宜，以左右民",
+      "image_cn": "天地交合通泰之象，君主以此成就天地之道，辅助天地化育万物，引导民众",
+      "attribute": "通达、安泰、和谐、顺利、繁荣",
+      "element": "土/天",
+      "direction": "西南/西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：拔茅茹，以其汇，征吉",
+          "explanation": "拔茅草连带其根，因其同类相连。出征吉祥，同心协力则吉。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：包荒，用冯河，不遐遗，朋亡，得尚于中行",
+          "explanation": "包容荒远，涉越大河，不遗弃远方之人。取中道而行。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：无平不陂，无往不复，艰贞无咎。勿恤其孚，于食有福",
+          "explanation": "没有只平不陂的，没有只去不回的。艰难守正则无咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：翩翩不富，以其邻，不戒以孚",
+          "explanation": "轻盈而不自满，与邻居以诚相待，不需戒备。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：帝乙归妹，以祉元吉",
+          "explanation": "帝乙嫁出妹妹，以此得福大吉。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：城复于隍，勿用师，自邑告命，贞吝",
+          "explanation": "城墙倒塌填回护城河。不可用兵，从城邑发布命令。物极必反。"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "name": "否",
+      "pinyin": "pǐ",
+      "name_cn": "天地否",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "坤(地)",
+      "binary": "111000",
+      "judgment": "否之匪人，不利君子贞，大往小来",
+      "judgment_cn": "闭塞不通不利于君子坚守，大的逝去小的到来",
+      "image": "天地不交否，君子以俭德辟难，不可荣以禄",
+      "image_cn": "天地不交闭塞之象，君子应当以节俭之德避难，不可贪图荣禄",
+      "attribute": "闭塞、困顿、不通、退守、隔阂",
+      "element": "天/土",
+      "direction": "西北/西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：拔茅茹，以其汇，贞吉，亨",
+          "explanation": "拔茅草连带其根。守正则吉，亨通。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：包承，小人吉，大人否，亨",
+          "explanation": "包容承担，小人得吉，大人否塞。处否之时，守正待时。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：包羞",
+          "explanation": "包容羞耻。处否之时，忍辱负重。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：有命，无咎，畴离祉",
+          "explanation": "有天命，无咎。同类得福。否极泰来之机。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：休否，大人吉。其亡其亡，系于苞桑",
+          "explanation": "否塞将止，大人得吉。警惕危亡如系于桑树根上。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：倾否，先否后喜",
+          "explanation": "倾覆否塞之局，先忧后喜。否极必倾，泰运将至。"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "name": "同人",
+      "pinyin": "tóng rén",
+      "name_cn": "天火同人",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "离(火)",
+      "binary": "111101",
+      "judgment": "同人于野，亨。利涉大川，利君子贞",
+      "judgment_cn": "在旷野中与人和同，亨通。利于渡过大河，利于君子坚守",
+      "image": "天与火同人，君子以类族辨物",
+      "image_cn": "天与火亲和同人之象，君子应当以族类分辨事物",
+      "attribute": "合同、团结、大同、志同道合、亲和",
+      "element": "天/火",
+      "direction": "西北/南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：同人于门，无咎",
+          "explanation": "在门口与人相同，无过错。出门即遇同道。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：同人于宗，吝",
+          "explanation": "只在宗族内和同，有局限遗憾。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：伏戎于莽，升其高陵，三岁不兴",
+          "explanation": "伏兵于草丛，登上高陵窥视，三年不得行动。心怀猜忌无法和同。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：乘其墉，弗克攻，吉",
+          "explanation": "登上对方城墙，却不攻击，吉祥。知难而退得吉。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：同人先号咷而后笑，大师克相遇",
+          "explanation": "和同之人先号啕大哭而后笑，大军战胜后会合。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：同人于郊，无悔",
+          "explanation": "在郊外与人和同，无后悔。和同虽远而能无悔。"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "name": "大有",
+      "pinyin": "dà yǒu",
+      "name_cn": "火天大有",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "乾(天)",
+      "binary": "101111",
+      "judgment": "元亨",
+      "judgment_cn": "大亨通",
+      "image": "火在天上大有，君子以遏恶扬善，顺天休命",
+      "image_cn": "火在天上大有收获之象，君子应当遏制恶行弘扬善德，顺应天道美善之命",
+      "attribute": "丰盛、富有、收获、成功、拥有",
+      "element": "火/天",
+      "direction": "南/西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：无交害，匪咎，艰则无咎",
+          "explanation": "无相互伤害，非过错。能知艰难则无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：大车以载，有攸往，无咎",
+          "explanation": "用大车装载，有所前往，无过错。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：公用亨于天子，小人弗克",
+          "explanation": "公侯能享用于天子，小人则不能。德位匹配方可承受财富。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：匪其彭，无咎",
+          "explanation": "不过分盛大，无过错。富而不骄则无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：厥孚交如，威如，吉",
+          "explanation": "以诚信相交，有威仪，吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：自天佑之，吉，无不利",
+          "explanation": "来自上天的护佑，吉祥，无所不利。"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "name": "谦",
+      "pinyin": "qiān",
+      "name_cn": "地山谦",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "艮(山)",
+      "binary": "000100",
+      "judgment": "亨，君子有终",
+      "judgment_cn": "亨通，君子有好的结局",
+      "image": "地中有山谦，君子以裒多益寡，称物平施",
+      "image_cn": "地中有山谦虚之象，君子应当减多增少，衡量事物公平施与",
+      "attribute": "谦虚、谦逊、谦让、平衡、节制",
+      "element": "土",
+      "direction": "西南/东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：谦谦君子，用涉大川，吉",
+          "explanation": "谦而又谦的君子，可以渡过大河，吉祥。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：鸣谦，贞吉",
+          "explanation": "谦虚的美名远扬，守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：劳谦，君子有终，吉",
+          "explanation": "有功劳而仍谦虚，君子有好结果，吉祥。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：无不利，撝谦",
+          "explanation": "发挥谦虚之德，无所不利。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：不富以其邻，利用侵伐，无不利",
+          "explanation": "虽不富有因得邻居拥护，利于征伐不逊者。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：鸣谦，利用行师，征邑国",
+          "explanation": "谦虚之名远扬，利于出兵征伐不顺从的城邑。"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "name": "豫",
+      "pinyin": "yù",
+      "name_cn": "雷地豫",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "坤(地)",
+      "binary": "001000",
+      "judgment": "利建侯行师",
+      "judgment_cn": "利于建立诸侯出动军队",
+      "image": "雷出地奋豫，先王以作乐崇德，殷荐之上帝，以配祖考",
+      "image_cn": "雷震大地振奋愉悦之象，先王创制音乐崇尚德行，隆重祭祀上帝配享祖先",
+      "attribute": "喜悦、安乐、豫备、音乐、振奋",
+      "element": "木/土",
+      "direction": "东/西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：鸣豫，凶",
+          "explanation": "以逸乐自鸣得意，凶险。乐极生悲。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：介于石，不终日，贞吉",
+          "explanation": "坚如磐石，不终日沉迷逸乐，守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：盱豫，悔。迟有悔",
+          "explanation": "仰面求人逸乐，有悔恨。迟疑不决更有悔。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：由豫，大有得。勿疑，朋盍簪",
+          "explanation": "从逸乐中大有收获。不必疑虑，朋友聚会如簪子聚发一般。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：贞疾，恒不死",
+          "explanation": "守正防疾，虽常病而不至于死。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：冥豫，成有渝，无咎",
+          "explanation": "昏暗地沉溺逸乐，已成之事能改变则无咎。"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "name": "随",
+      "pinyin": "suí",
+      "name_cn": "泽雷随",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "震(雷)",
+      "binary": "011001",
+      "judgment": "元亨利贞，无咎",
+      "judgment_cn": "大亨通利于坚守，无过错",
+      "image": "泽中有雷随，君子以向晦入宴息",
+      "image_cn": "泽中有雷随从之象，君子傍晚入室休息",
+      "attribute": "随从、跟随、顺应、灵活、随机应变",
+      "element": "金/木",
+      "direction": "西/东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：官有渝，贞吉。出门交有功",
+          "explanation": "官职有变，守正则吉。出门交往能建功。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：系小子，失丈夫",
+          "explanation": "系恋小孩则失去丈夫。因小失大。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：系丈夫，失小子。随有求得，利居贞",
+          "explanation": "系恋丈夫失去小孩。追随而有收获，利于安居守正。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：随有获，贞凶。有孚在道，以明，何咎",
+          "explanation": "追随而有收获，守正防凶。有诚信合于道，光明正大，何咎之有。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：孚于嘉，吉",
+          "explanation": "诚信于美好之事，吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：拘系之，乃从维之。王用亨于西山",
+          "explanation": "被拘系后又被释放。君王用于祭祀西山。"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "name": "蛊",
+      "pinyin": "gǔ",
+      "name_cn": "山风蛊",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "巽(风)",
+      "binary": "100110",
+      "judgment": "元亨，利涉大川，先甲三日，后甲三日",
+      "judgment_cn": "大亨通利于渡大河，甲日前三日后三日",
+      "image": "山下有风蛊，君子以振民育德",
+      "image_cn": "山下有风败坏之象，君子应当振奋民众培育德行",
+      "attribute": "败坏、整治、革新、除弊、挽救",
+      "element": "土/木",
+      "direction": "东北/东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：干父之蛊，有子，考无咎，厉终吉",
+          "explanation": "整治父亲的积弊，有子承当，亡父无咎，虽历危终获吉。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：干母之蛊，不可贞",
+          "explanation": "整治母亲的积弊，不可过于强硬。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：干父之蛊，小有悔，无大咎",
+          "explanation": "整治父亲积弊，小有懊悔，无大咎害。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：裕父之蛊，往见吝",
+          "explanation": "宽容父亲的积弊不整治，前往将见遗憾。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：干父之蛊，用誉",
+          "explanation": "整治父亲积弊，获得赞誉。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：不事王侯，高尚其事",
+          "explanation": "不侍奉王侯，高尚自己的志节。功成身退。"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "name": "临",
+      "pinyin": "lín",
+      "name_cn": "地泽临",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "兑(泽)",
+      "binary": "000011",
+      "judgment": "元亨利贞，至于八月有凶",
+      "judgment_cn": "大亨通利于坚守，到八月有凶险",
+      "image": "泽上有地临，君子以教思无穷，容保民无疆",
+      "image_cn": "泽上有地临下之象，君子应当无穷尽地教化思虑，无限地容纳保护民众",
+      "attribute": "临近、统治、居高临下、监察、督导",
+      "element": "土/金",
+      "direction": "西南/西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：咸临，贞吉",
+          "explanation": "以感化之道临下，守正则吉。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：咸临，吉，无不利",
+          "explanation": "以感化之道临下，吉祥，无所不利。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：甘临，无攸利。既忧之，无咎",
+          "explanation": "以甜言蜜语临下，无所利。能忧而改之则无咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：至临，无咎",
+          "explanation": "以切至真诚临下，无过失。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：知临，大君之宜，吉",
+          "explanation": "以智慧临下，是君王适宜的方式，吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：敦临，吉，无咎",
+          "explanation": "以敦厚临下，吉祥，无咎。"
+        }
+      ]
+    },
+    {
+      "index": 20,
+      "name": "观",
+      "pinyin": "guān",
+      "name_cn": "风地观",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "坤(地)",
+      "binary": "110000",
+      "judgment": "盥而不荐，有孚颙若",
+      "judgment_cn": "洗手后还未献祭，诚信恭敬之貌",
+      "image": "风行地上观，先王以省方观民设教",
+      "image_cn": "风行地上观察之象，先王巡视四方观察民情设立教化",
+      "attribute": "观察、展示、示范、仰观、教化",
+      "element": "木/土",
+      "direction": "东南/西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：童观，小人无咎，君子吝",
+          "explanation": "如孩童般幼稚地观视，小人无咎，君子则有遗憾。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：窥观，利女贞",
+          "explanation": "从门缝中窥视，利于女子守正。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：观我生，进退",
+          "explanation": "观察自己的行为，审时进退。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：观国之光，利用宾于王",
+          "explanation": "观察国家的光辉，利于作君王的宾客。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：观我生，君子无咎",
+          "explanation": "观察自己的行为，君子无咎。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：观其生，君子无咎",
+          "explanation": "观察他人的行为，君子无咎。"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "name": "噬嗑",
+      "pinyin": "shì hé",
+      "name_cn": "火雷噬嗑",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "震(雷)",
+      "binary": "101001",
+      "judgment": "亨，利用狱",
+      "judgment_cn": "亨通，利于用刑断狱",
+      "image": "雷电噬嗑，先王以明罚敕法",
+      "image_cn": "雷电交加咬合之象，先王明示刑罚整饬法律",
+      "attribute": "咬合、刑罚、决断、破除障碍、执法",
+      "element": "火/木",
+      "direction": "南/东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：屦校灭趾，无咎",
+          "explanation": "脚戴刑具遮住脚趾，无咎。小惩大戒之象。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：噬肤灭鼻，无咎",
+          "explanation": "咬破皮肤伤及鼻子，无咎。执法适当则无过。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：噬腊肉，遇毒。小吝，无咎",
+          "explanation": "咬腊肉遇到毒物，小有遗憾，无大咎。遇阻而不顺。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：噬干胏，得金矢，利艰贞，吉",
+          "explanation": "咬干骨头，得到铜箭头。利于艰难中守正，吉祥。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：噬干肉，得黄金，贞厉，无咎",
+          "explanation": "咬干肉得黄金，守正则虽有危厉而无咎。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：何校灭耳，凶",
+          "explanation": "肩戴重枷遮住耳朵，凶险。罪过深重不可赦。"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "name": "贲",
+      "pinyin": "bì",
+      "name_cn": "山火贲",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "离(火)",
+      "binary": "100101",
+      "judgment": "亨，小利有攸往",
+      "judgment_cn": "亨通，小有利于前往",
+      "image": "山下有火贲，君子以明庶政，无敢折狱",
+      "image_cn": "山下有火文饰之象，君子应当明察各项政务，不敢草率断案",
+      "attribute": "文饰、装饰、美化、礼仪、文化",
+      "element": "土/火",
+      "direction": "东北/南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：贲其趾，舍车而徒",
+          "explanation": "装饰脚趾，舍弃车而徒步。返璞归真之始。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：贲其须",
+          "explanation": "装饰胡须。文饰依附于本质。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：贲如濡如，永贞吉",
+          "explanation": "文饰而润泽，长久守正则吉。华而有实。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：贲如皤如，白马翰如，匪寇婚媾",
+          "explanation": "素白文饰如白马飞奔。来者非寇乃为婚媾。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：贲于丘园，束帛戋戋，吝，终吉",
+          "explanation": "在丘园中质朴装饰，微薄束帛为礼。虽有憾惜终获吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：白贲，无咎",
+          "explanation": "以纯白质朴为饰，无咎。返璞归真，饰之极也。"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "name": "剥",
+      "pinyin": "bō",
+      "name_cn": "山地剥",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "坤(地)",
+      "binary": "100000",
+      "judgment": "不利有攸往",
+      "judgment_cn": "不利于有所前往",
+      "image": "山附于地剥，上以厚下安宅",
+      "image_cn": "山依附于地剥落之象，上位者应当厚待下民稳固根基",
+      "attribute": "剥落、衰退、侵蚀、小人当道、守正待时",
+      "element": "土",
+      "direction": "东北/西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：剥床以足，蔑贞凶",
+          "explanation": "剥蚀床脚，无视正道则凶。衰败从根基开始。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：剥床以辨，蔑贞凶",
+          "explanation": "剥蚀床板，无视正道则凶。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：剥之，无咎",
+          "explanation": "处于剥蚀之中而能无咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：剥床以肤，凶",
+          "explanation": "剥蚀到床上人的肌肤，凶险已极。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：贯鱼，以宫人宠，无不利",
+          "explanation": "鱼贯而入，以宫女受宠的方式承顺，无所不利。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：硕果不食，君子得舆，小人剥庐",
+          "explanation": "硕果不被食用。君子得车乘坐，小人被掀翻房舍。"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "name": "复",
+      "pinyin": "fù",
+      "name_cn": "地雷复",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "震(雷)",
+      "binary": "000001",
+      "judgment": "亨。出入无疾，朋来无咎",
+      "judgment_cn": "亨通。出入无碍，朋友来无过错",
+      "image": "雷在地中复，先王以至日闭关，商旅不行，后不省方",
+      "image_cn": "雷在地中回复之象，先王在冬至闭关，商旅不行，君主不巡视四方",
+      "attribute": "回复、复归、复兴、回归、新生",
+      "element": "土/木",
+      "direction": "西南/东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：不远复，无祗悔，元吉",
+          "explanation": "走不远就返回，无大的悔恨，大吉。知错即改。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：休复，吉",
+          "explanation": "美好地回复，吉祥。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：频复，厉，无咎",
+          "explanation": "皱着眉头回复，虽有危厉但无咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：中行独复",
+          "explanation": "行至中途独自回复。独善其身。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：敦复，无悔",
+          "explanation": "敦厚地回复，无后悔。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：迷复，凶，有灾眚。用行师，终有大败",
+          "explanation": "迷失方向而回复，凶险有灾祸。出兵必将大败。"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "name": "无妄",
+      "pinyin": "wú wàng",
+      "name_cn": "天雷无妄",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "震(雷)",
+      "binary": "111001",
+      "judgment": "元亨利贞。其匪正有眚，不利有攸往",
+      "judgment_cn": "大亨通利于坚守。心术不正则有灾祸，不利于有所前往",
+      "image": "天下雷行物与无妄，先王以茂对时育万物",
+      "image_cn": "天下雷行万物不敢妄为之象，先王以盛德顺应天时化育万物",
+      "attribute": "不妄为、真诚、自然、无虚妄、顺天应时",
+      "element": "天/木",
+      "direction": "西北/东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：无妄，往吉",
+          "explanation": "不妄为，前往则吉祥。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：不耕获，不菑畲，则利有攸往",
+          "explanation": "不耕种而想收获，不开荒而想熟田。不妄求则利有攸往。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：无妄之灾，或系之牛，行人之得，邑人之灾",
+          "explanation": "无妄的灾祸。系着的牛被路人牵走，邑人反受其灾。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：可贞，无咎",
+          "explanation": "可以守正，无过咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：无妄之疾，勿药有喜",
+          "explanation": "无妄之疾不需用药，自愈有喜。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：无妄，行有眚，无攸利",
+          "explanation": "虽不妄为，行动仍有灾，无所利。物极必反之象。"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "name": "大畜",
+      "pinyin": "dà xù",
+      "name_cn": "山天大畜",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "乾(天)",
+      "binary": "100111",
+      "judgment": "利贞。不家食吉，利涉大川",
+      "judgment_cn": "利于坚守正道。不在家闲食则吉，利于渡过大河",
+      "image": "天在山中大畜，君子以多识前言往行，以畜其德",
+      "image_cn": "天在山中大积蓄之象，君子应当多学习前人的言行，积蓄自己的德行",
+      "attribute": "大积蓄、蕴藏、厚积、涵养、储能",
+      "element": "土/天",
+      "direction": "东北/西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：有厉，利已",
+          "explanation": "有危险，利于停止。蓄力之初不宜冒进。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：舆说輹",
+          "explanation": "车轮脱开车轴。暂止以蓄力。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：良马逐，利艰贞。曰闲舆卫，利有攸往",
+          "explanation": "良马奔驰，利于艰难守正。练习车马护卫，利有攸往。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：童牛之牿，元吉",
+          "explanation": "小牛角上装横木以防伤人，大吉。防患于未然。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：豮豕之牙，吉",
+          "explanation": "阉猪的獠牙不易伤人，吉祥。以柔克刚。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：何天之衢，亨",
+          "explanation": "通达天道的大路，亨通。蓄极则通达于天下。"
+        }
+      ]
+    },
+    {
+      "index": 27,
+      "name": "颐",
+      "pinyin": "yí",
+      "name_cn": "山雷颐",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "震(雷)",
+      "binary": "100001",
+      "judgment": "贞吉。观颐，自求口实",
+      "judgment_cn": "坚守正道吉。观察养生之道，自己谋求食物",
+      "image": "山下有雷颐，君子以慎言语节饮食",
+      "image_cn": "山下有雷颐养之象，君子应当谨慎言语节制饮食",
+      "attribute": "颐养、养生、饮食、言语、蓄养",
+      "element": "土/木",
+      "direction": "东北/东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：舍尔灵龟，观我朵颐，凶",
+          "explanation": "舍弃你的灵龟不用，却垂涎看我吃东西，凶。弃本求末之象。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：颠颐，拂经于丘颐，征凶",
+          "explanation": "颠倒颐养之道，违背常理于高处求养，出征有凶。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：拂颐，贞凶。十年勿用，无攸利",
+          "explanation": "违背颐养之道，守正亦有凶。十年无用，无所利。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：颠颐，吉。虎视眈眈，其欲逐逐，无咎",
+          "explanation": "反求颐养，吉祥。虎视眈眈而不过于贪求则无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：拂经，居贞吉，不可涉大川",
+          "explanation": "虽违常理，安居守正则吉，不可渡大川。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：由颐，厉吉，利涉大川",
+          "explanation": "从颐养之道，虽危而吉，利于渡大河。"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "name": "大过",
+      "pinyin": "dà guò",
+      "name_cn": "泽风大过",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "巽(风)",
+      "binary": "011110",
+      "judgment": "栋桡，利有攸往，亨",
+      "judgment_cn": "栋梁弯曲，利于有所前往，亨通",
+      "image": "泽灭木大过，君子以独立不惧，遁世无闷",
+      "image_cn": "泽水淹没树木大过之象，君子应当独立不惧，隐居不感到苦闷",
+      "attribute": "太过、过度、非常、超出常理、独立不惧",
+      "element": "金/木",
+      "direction": "西/东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：藉用白茅，无咎",
+          "explanation": "用白茅垫垫物，无咎。至慎至敬则无过。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：枯杨生稊，老夫得其女妻，无不利",
+          "explanation": "枯杨发新枝，老夫得少女为妻，无所不利。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：栋桡，凶",
+          "explanation": "大梁弯曲，凶险。刚愎自用则危。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：栋隆，吉。有它，吝",
+          "explanation": "大梁隆起，吉祥。另有变故则有憾惜。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：枯杨生华，老妇得其士夫，无咎无誉",
+          "explanation": "枯杨开花，老妇得少男为夫。无咎亦无誉。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：过涉灭顶，凶，无咎",
+          "explanation": "涉水过深淹没头顶，凶险。但勇于担当故无咎。"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "name": "坎",
+      "pinyin": "kǎn",
+      "name_cn": "坎为水",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "坎(水)",
+      "binary": "010010",
+      "judgment": "习坎，有孚，维心亨，行有尚",
+      "judgment_cn": "重重险陷，有诚信，内心亨通，行动有可嘉尚之处",
+      "image": "水洊至习坎，君子以常德行，习教事",
+      "image_cn": "水连续到来重重险陷之象，君子应当恒久保持德行，反复学习教化之事",
+      "attribute": "险陷、困难、危险、水德、守信",
+      "element": "水",
+      "direction": "北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：习坎，入于坎窞，凶",
+          "explanation": "重重险陷，坠入深坑，凶。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：坎有险，求小得",
+          "explanation": "险陷中有危险，只可求小有所得。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：来之坎坎，险且枕，入于坎窞，勿用",
+          "explanation": "前后皆险，危险而且深陷。坠入深坑，不可妄动。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：樽酒簋贰，用缶，纳约自牖，终无咎",
+          "explanation": "樽酒簋食，用瓦缶盛之，从窗口送入简约之物。终无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：坎不盈，祗既平，无咎",
+          "explanation": "险陷未满，只差一点就平了。无咎。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：系用徽纆，寘于丛棘，三岁不得，凶",
+          "explanation": "用绳索捆绑，囚置于荆棘丛中。三年不得脱，凶。"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "name": "离",
+      "pinyin": "lí",
+      "name_cn": "离为火",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "离(火)",
+      "binary": "101101",
+      "judgment": "利贞，亨。畜牝牛吉",
+      "judgment_cn": "利于坚守正道，亨通。畜养母牛吉祥",
+      "image": "明两作离，大人以继明照于四方",
+      "image_cn": "光明重叠离火之象，大人以持续的光明照耀四方",
+      "attribute": "光明、依附、文明、美丽、照亮",
+      "element": "火",
+      "direction": "南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：履错然，敬之无咎",
+          "explanation": "步履交错杂乱，保持敬意则无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：黄离，元吉",
+          "explanation": "黄色为中色，附丽于中道，大吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：日昃之离，不鼓缶而歌，则大耋之嗟，凶",
+          "explanation": "日薄西山之光。不敲瓦器而高歌则徒自悲叹。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：突如其来如，焚如，死如，弃如",
+          "explanation": "突然而来，如火烧，如死灭，如被抛弃。不中不正之凶。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：出涕沱若，戚嗟若，吉",
+          "explanation": "泪流满面，悲伤叹息。知忧惧则得吉。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：王用出征，有嘉折首，获匪其丑，无咎",
+          "explanation": "君王出征，嘉奖斩首之功。获的不是其同类。无咎。"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "name": "咸",
+      "pinyin": "xián",
+      "name_cn": "泽山咸",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "艮(山)",
+      "binary": "011100",
+      "judgment": "亨，利贞，取女吉",
+      "judgment_cn": "亨通利于坚守，娶妻吉祥",
+      "image": "山上有泽咸，君子以虚受人",
+      "image_cn": "山上有泽感应之象，君子应当以虚心接纳他人",
+      "attribute": "感应、感情、婚姻、心灵相通、互动",
+      "element": "金/土",
+      "direction": "西/东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：咸其拇",
+          "explanation": "感应在大脚趾。感应之初，尚浅未深。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：咸其腓，凶，居吉",
+          "explanation": "感应在小腿肚。躁动则凶，安居则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：咸其股，执其随，往吝",
+          "explanation": "感应在大腿，执意追随。前往有憾惜。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：贞吉，悔亡。憧憧往来，朋从尔思",
+          "explanation": "守正则吉，悔恨消亡。往来憧憧，朋友会认同你的思想。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：咸其脢，无悔",
+          "explanation": "感应在背脊肉。无后悔。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：咸其辅颊舌",
+          "explanation": "感应在面颊和舌头。言语感应，巧言令色。"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "name": "恒",
+      "pinyin": "héng",
+      "name_cn": "雷风恒",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "巽(风)",
+      "binary": "001110",
+      "judgment": "亨，无咎，利贞，利有攸往",
+      "judgment_cn": "亨通无过，利于坚守，利于有所前往",
+      "image": "雷风恒，君子以立不易方",
+      "image_cn": "雷风相随恒久之象，君子应当立身行道不改变方向",
+      "attribute": "恒久、持久、稳定、不变、夫妇之道",
+      "element": "木",
+      "direction": "东/东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：浚恒，贞凶，无攸利",
+          "explanation": "过度深求恒久，守正亦凶。凡事不可求之过深。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：悔亡",
+          "explanation": "悔恨消亡。恒守中道则无悔。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：不恒其德，或承之羞，贞吝",
+          "explanation": "不能恒守德行，或蒙受羞辱。守正仍有憾惜。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：田无禽",
+          "explanation": "田猎无所得。恒居不当位则无收获。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：恒其德，贞。妇人吉，夫子凶",
+          "explanation": "恒守其德而守正。妇人以此为吉，男子以此为凶。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：振恒，凶",
+          "explanation": "振动动摇恒道，凶。恒极则变，不变则危。"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "name": "遁",
+      "pinyin": "dùn",
+      "name_cn": "天山遁",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "艮(山)",
+      "binary": "111100",
+      "judgment": "亨，小利贞",
+      "judgment_cn": "亨通，小有利益于坚守",
+      "image": "天下有山遁，君子以远小人，不恶而严",
+      "image_cn": "天下有山退避之象，君子应当远离小人，不露厌恶而自有威严",
+      "attribute": "退避、隐遁、退守、远离、韬光养晦",
+      "element": "天/土",
+      "direction": "西北/东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：遁尾，厉，勿用有攸往",
+          "explanation": "退避在最后面，危险。不宜有所前往。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：执之用黄牛之革，莫之胜说",
+          "explanation": "用黄牛皮革牢牢系住，无法解脱。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：系遁，有疾厉，畜臣妾吉",
+          "explanation": "被系恋而不得退避，有疾病危险。畜养臣妾则吉。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：好遁，君子吉，小人否",
+          "explanation": "喜好退避之道，君子得吉，小人则否。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：嘉遁，贞吉",
+          "explanation": "嘉美的退避，守正则吉。适时功成身退。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：肥遁，无不利",
+          "explanation": "宽裕从容地退避，无所不利。退隐得宜。"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "name": "大壮",
+      "pinyin": "dà zhuàng",
+      "name_cn": "雷天大壮",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "乾(天)",
+      "binary": "001111",
+      "judgment": "利贞",
+      "judgment_cn": "利于坚守正道",
+      "image": "雷在天上大壮，君子以非礼弗履",
+      "image_cn": "雷在天上盛大强壮之象，君子不做非礼之事",
+      "attribute": "强壮、盛大、力量、刚健、守正",
+      "element": "木/天",
+      "direction": "东/西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：壮于趾，征凶，有孚",
+          "explanation": "强壮在脚趾，出征有凶。虽有诚信而力量不足。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：贞吉",
+          "explanation": "守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：小人用壮，君子用罔，贞厉。羝羊触藩，羸其角",
+          "explanation": "小人恃强，君子则不如此。如公羊顶撞藩篱伤了角。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：贞吉，悔亡。藩决不羸，壮于大舆之輹",
+          "explanation": "守正则吉，悔恨消亡。冲破藩篱而不受伤，比大车的轮轴更坚固。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：丧羊于易，无悔",
+          "explanation": "在田畔丢失了羊，无后悔。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：羝羊触藩，不能退，不能遂，无攸利，艰则吉",
+          "explanation": "公羊被藩篱卡住，进退不得。无所利，知艰难则吉。"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "name": "晋",
+      "pinyin": "jìn",
+      "name_cn": "火地晋",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "坤(地)",
+      "binary": "101000",
+      "judgment": "康侯用锡马蕃庶，昼日三接",
+      "judgment_cn": "康侯被赏赐众多良马，一日之内三次接见",
+      "image": "明出地上晋，君子以自昭明德",
+      "image_cn": "光明从地上升起晋进之象，君子应当自己彰显光明的德行",
+      "attribute": "前进、晋升、发展、光明、进取",
+      "element": "火/土",
+      "direction": "南/西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：晋如摧如，贞吉。罔孚，裕无咎",
+          "explanation": "或进或退，守正则吉。未得信任，宽裕处之无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：晋如愁如，贞吉。受兹介福，于其王母",
+          "explanation": "前进中忧愁，守正则吉。从王母那里得到大福。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：众允，悔亡",
+          "explanation": "众人信任，悔恨消亡。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：晋如鼫鼠，贞厉",
+          "explanation": "前进如大老鼠般贪婪畏缩。守正也有危厉。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：悔亡，失得勿恤，往吉，无不利",
+          "explanation": "悔恨消亡，不计得失。前往吉祥无所不利。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：晋其角，维用伐邑，厉吉无咎，贞吝",
+          "explanation": "前进到角尖。用于征伐邑国，虽危而可吉无咎。守正仍有憾惜。"
+        }
+      ]
+    },
+    {
+      "index": 36,
+      "name": "明夷",
+      "pinyin": "míng yí",
+      "name_cn": "地火明夷",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "离(火)",
+      "binary": "000101",
+      "judgment": "利艰贞",
+      "judgment_cn": "利于在艰难中坚守正道",
+      "image": "明入地中明夷，君子以莅众，用晦而明",
+      "image_cn": "光明落入地中明夷之象，君子治理民众，以隐晦的方式保持明智",
+      "attribute": "晦暗、受伤、韬光养晦、隐忍、黑暗中的光明",
+      "element": "土/火",
+      "direction": "西南/南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：明夷于飞，垂其翼。君子于行，三日不食，有攸往，主人有言",
+          "explanation": "受伤的鸟飞时垂下翅膀。君子出行三日不食，有所前往时会遭受非议。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：明夷，夷于左股，用拯马壮，吉",
+          "explanation": "光明受伤，伤在左大腿。用强壮的马来救助，吉祥。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：明夷于南狩，得其大首，不可疾贞",
+          "explanation": "在南方狩猎中去除昏暗而获其首恶。不可急于求成。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：入于左腹，获明夷之心，于出门庭",
+          "explanation": "进入左腹，获得明夷之心，于是出门远行。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：箕子之明夷，利贞",
+          "explanation": "如箕子般的明夷之德，利于守正。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：不明晦，初登于天，后入于地",
+          "explanation": "不明而昏暗，起初升至天上，后来坠入地下。"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "name": "家人",
+      "pinyin": "jiā rén",
+      "name_cn": "风火家人",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "离(火)",
+      "binary": "110101",
+      "judgment": "利女贞",
+      "judgment_cn": "利于女子坚守正道",
+      "image": "风自火出家人，君子以言有物而行有恒",
+      "image_cn": "风从火出家人之象，君子说话有内容行动有恒心",
+      "attribute": "家庭、家人、亲情、伦理、内部",
+      "element": "木/火",
+      "direction": "东南/南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：闲有家，悔亡",
+          "explanation": "家中有防备约束，悔恨消亡。治家之始重在预防。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：无攸遂，在中馈，贞吉",
+          "explanation": "无专断之事，主持家中饮食。守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：家人嗃嗃，悔厉吉。妇子嘻嘻，终吝",
+          "explanation": "家人严整有威，虽有悔厉而终吉。妇孺嘻嘻哈哈，终有憾惜。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：富家，大吉",
+          "explanation": "家庭富裕，大吉。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：王假有家，勿恤，吉",
+          "explanation": "君王来到家中，不必担忧，吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：有孚威如，终吉",
+          "explanation": "有诚信和威仪，终获吉祥。"
+        }
+      ]
+    },
+    {
+      "index": 38,
+      "name": "睽",
+      "pinyin": "kuí",
+      "name_cn": "火泽睽",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "兑(泽)",
+      "binary": "101011",
+      "judgment": "小事吉",
+      "judgment_cn": "小事吉祥",
+      "image": "上火下泽睽，君子以同而异",
+      "image_cn": "火在上泽在下乖离之象，君子在相同中看到差异",
+      "attribute": "乖离、分歧、差异、对立、矛盾中共处",
+      "element": "火/金",
+      "direction": "南/西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：悔亡，丧马勿逐，自复。见恶人，无咎",
+          "explanation": "悔恨消亡。丢失的马不必追，它会自己回来。见恶人而无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：遇主于巷，无咎",
+          "explanation": "在巷中遇到主人，无咎。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：见舆曳，其牛掣，其人天且劓，无初有终",
+          "explanation": "见车子被拖住，牛被牵制，人受刑。无好的开始却有好的结果。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：睽孤，遇元夫，交孚，厉无咎",
+          "explanation": "乖异而孤独，遇到大丈夫。以诚信相交，虽厉无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：悔亡，厥宗噬肤，往何咎",
+          "explanation": "悔恨消亡。同宗之人相啮而合。前往何咎。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：睽孤，见豕负涂，载鬼一车，先张之弧，后说之弧。匪寇婚媾，往遇雨则吉",
+          "explanation": "乖离孤独，见猪背涂泥，载鬼一车。先拉开弓，后放下。非寇乃婚媾。遇雨则吉。"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "name": "蹇",
+      "pinyin": "jiǎn",
+      "name_cn": "水山蹇",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "艮(山)",
+      "binary": "010100",
+      "judgment": "利西南，不利东北。利见大人，贞吉",
+      "judgment_cn": "利于西南不利东北，利于见大人，坚守正道吉",
+      "image": "山上有水蹇，君子以反身修德",
+      "image_cn": "山上有水艰难之象，君子应当反躬自省修养德行",
+      "attribute": "艰难、困阻、跛足、反省、知难而止",
+      "element": "水/土",
+      "direction": "北/东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：往蹇，来誉",
+          "explanation": "前往艰难，回来则得赞誉。知难而退反得美誉。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：王臣蹇蹇，匪躬之故",
+          "explanation": "王臣屡经蹇难，不为自身而是为了国事。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：往蹇，来反",
+          "explanation": "前往艰难，回来倒也平反。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：往蹇，来连",
+          "explanation": "前往艰难，回来也有牵连。进亦难退亦难。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：大蹇，朋来",
+          "explanation": "大难之时，朋友来助。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：往蹇，来硕，吉。利见大人",
+          "explanation": "前往艰难，回来有大收获，吉祥。利于见大人。"
+        }
+      ]
+    },
+    {
+      "index": 40,
+      "name": "解",
+      "pinyin": "xiè",
+      "name_cn": "雷水解",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "坎(水)",
+      "binary": "001010",
+      "judgment": "利西南，无所往，其来复吉。有攸往，夙吉",
+      "judgment_cn": "利于西南，无所前往则来复吉祥，有所前往要及早则吉",
+      "image": "雷雨作解，君子以赦过宥罪",
+      "image_cn": "雷雨交作解脱之象，君子应当赦免过错宽恕罪人",
+      "attribute": "解脱、化解、释放、解难、宽松",
+      "element": "木/水",
+      "direction": "东/北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：无咎",
+          "explanation": "无过咎。困难开始解除。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：田获三狐，得黄矢，贞吉",
+          "explanation": "打猎获得三只狐狸，得到黄色箭矢。守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：负且乘，致寇至，贞吝",
+          "explanation": "背着东西又乘车，招致盗寇。守正也有憾惜。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：解而拇，朋至斯孚",
+          "explanation": "解开你脚拇趾的束缚，朋友到来便有诚信。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：君子维有解，吉。有孚于小人",
+          "explanation": "君子有解除之道，吉祥。以诚信感化小人。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：公用射隼于高墉之上，获之，无不利",
+          "explanation": "王公在高墙上射鸷鸟，获得之，无所不利。"
+        }
+      ]
+    },
+    {
+      "index": 41,
+      "name": "损",
+      "pinyin": "sǔn",
+      "name_cn": "山泽损",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "兑(泽)",
+      "binary": "100011",
+      "judgment": "有孚，元吉，无咎，可贞，利有攸往",
+      "judgment_cn": "有诚信则大吉无过，可坚守利于前往",
+      "image": "山下有泽损，君子以惩忿窒欲",
+      "image_cn": "山下有泽减损之象，君子应当克制愤怒抑制欲望",
+      "attribute": "减损、损失、克制、损下益上、节制",
+      "element": "土/金",
+      "direction": "东北/西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：已事遄往，无咎，酌损之",
+          "explanation": "事毕即速去，无咎。酌情损减。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：利贞，征凶，弗损益之",
+          "explanation": "利于守正，出征则凶。不减损反而增益。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：三人行，则损一人。一人行，则得其友",
+          "explanation": "三人同行则损一人。一人独行则得友。阴阳相配之道。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：损其疾，使遄有喜，无咎",
+          "explanation": "损去疾病，使之速愈有喜，无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：或益之十朋之龟，弗克违，元吉",
+          "explanation": "有人增益价值十朋的大龟，无法推辞，大吉。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：弗损益之，无咎，贞吉，利有攸往，得臣无家",
+          "explanation": "不减损而反增益，无咎。守正则吉利有前往，得无私臣佐。"
+        }
+      ]
+    },
+    {
+      "index": 42,
+      "name": "益",
+      "pinyin": "yì",
+      "name_cn": "风雷益",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "震(雷)",
+      "binary": "110001",
+      "judgment": "利有攸往，利涉大川",
+      "judgment_cn": "利于有所前往，利于渡过大河",
+      "image": "风雷益，君子以见善则迁，有过则改",
+      "image_cn": "风雷相益增益之象，君子看见善行就学习，有过错就改正",
+      "attribute": "增益、利益、助益、损上益下、进步",
+      "element": "木",
+      "direction": "东南/东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：利用为大作，元吉，无咎",
+          "explanation": "利于大作为，大吉，无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：或益之十朋之龟，弗克违，永贞吉。王用享于帝，吉",
+          "explanation": "有人增益价值十朋的大龟不可推辞，永远守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：益之用凶事，无咎。有孚中行，告公用圭",
+          "explanation": "增益用于凶事，无咎。有诚信行中道，以玉圭禀告王公。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：中行，告公从，利用为依迁国",
+          "explanation": "行中道禀告王公被听从，利于作为迁国的依靠。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：有孚惠心，勿问元吉。有孚惠我德",
+          "explanation": "有诚信惠爱之心，不必问大吉。有诚信以我的德行为惠。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：莫益之，或击之，立心勿恒，凶",
+          "explanation": "无人增益他，反有人攻击他。立心不恒久，凶。"
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "name": "夬",
+      "pinyin": "guài",
+      "name_cn": "泽天夬",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "乾(天)",
+      "binary": "011111",
+      "judgment": "扬于王庭，孚号有厉",
+      "judgment_cn": "在王庭上宣扬，有诚信地呼号而有危险",
+      "image": "泽上于天夬，君子以施禄及下，居德则忌",
+      "image_cn": "泽水在天上决断之象，君子应当施恩禄于下，居功自得则是忌讳",
+      "attribute": "决断、决裂、果断、去除、裁决",
+      "element": "金/天",
+      "direction": "西/西北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：壮于前趾，往不胜，为咎",
+          "explanation": "强壮在于前趾，前往不能取胜则为咎。力量不足勿冒进。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：惕号，莫夜有戎，勿恤",
+          "explanation": "警惕地呼号，暮夜有兵戎来袭也不须担忧。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：壮于頄，有凶。君子夬夬，独行遇雨，若濡有愠，无咎",
+          "explanation": "壮在颧骨上有凶。君子果断独行遇雨，被沾湿而恼怒但无咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：臀无肤，其行次且。牵羊悔亡，闻言不信",
+          "explanation": "臀部无皮肤行动困难。牵羊而往悔亡，但闻善言而不相信。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：苋陆夬夬，中行无咎",
+          "explanation": "如苋草般柔脆却果断决断，行中道则无咎。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：无号，终有凶",
+          "explanation": "没有呼号，终有凶险。众阳决一阴的最终结果。"
+        }
+      ]
+    },
+    {
+      "index": 44,
+      "name": "姤",
+      "pinyin": "gòu",
+      "name_cn": "天风姤",
+      "upper_trigram": "乾(天)",
+      "lower_trigram": "巽(风)",
+      "binary": "111110",
+      "judgment": "女壮，勿用取女",
+      "judgment_cn": "女子过于强壮，不要娶这样的女子",
+      "image": "天下有风姤，后以施命诰四方",
+      "image_cn": "天下有风相遇之象，君主以此发布命令告谕四方",
+      "attribute": "相遇、邂逅、不期而遇、偶合、一阴五阳",
+      "element": "天/木",
+      "direction": "西北/东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：系于金柅，贞吉。有攸往，见凶。羸豕孚蹢躅",
+          "explanation": "系于金属刹车器上，守正则吉。有所前往则见凶。如瘦猪徘徊不前。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：包有鱼，无咎，不利宾",
+          "explanation": "包中有鱼，无咎。不利于给宾客享用。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：臀无肤，其行次且，厉，无大咎",
+          "explanation": "臀部无皮肤行走困难，有危厉但无大咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：包无鱼，起凶",
+          "explanation": "包中没有鱼，引发的凶险。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：以杞包瓜，含章，有陨自天",
+          "explanation": "用杞柳包裹瓜果，内含华章。有物自天而降。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：姤其角，吝，无咎",
+          "explanation": "相遇于角尖，虽有憾惜但无咎。"
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "name": "萃",
+      "pinyin": "cuì",
+      "name_cn": "泽地萃",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "坤(地)",
+      "binary": "011000",
+      "judgment": "亨。王假有庙，利见大人，亨利贞",
+      "judgment_cn": "亨通。君王到宗庙祭祀，利于见大人，亨通利于坚守",
+      "image": "泽上于地萃，君子以除戎器，戒不虞",
+      "image_cn": "泽水聚集在地上荟萃之象，君子应当修整兵器，戒备意外之事",
+      "attribute": "聚集、荟萃、汇聚、精英、团结",
+      "element": "金/土",
+      "direction": "西/西南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：有孚不终，乃乱乃萃。若号，一握为笑，勿恤，往无咎",
+          "explanation": "诚信不能始终，则有混乱。呼号后一握手欢笑，无忧往前无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：引吉，无咎。孚乃利用禴",
+          "explanation": "牵引则吉无咎。诚信则利于简薄的祭祀。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：萃如嗟如，无攸利。往无咎，小吝",
+          "explanation": "聚集而悲叹，无所利。前往虽无咎而有小憾惜。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：大吉，无咎",
+          "explanation": "大吉，无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：萃有位，无咎。匪孚，元永贞，悔亡",
+          "explanation": "聚集而有其位，无咎。虽有未信服者，恒久守正则悔亡。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：赍咨涕洟，无咎",
+          "explanation": "叹息流泪，无咎。聚极将散之悲。"
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "name": "升",
+      "pinyin": "shēng",
+      "name_cn": "地风升",
+      "upper_trigram": "坤(地)",
+      "lower_trigram": "巽(风)",
+      "binary": "000110",
+      "judgment": "元亨，用见大人，勿恤，南征吉",
+      "judgment_cn": "大亨通，宜见大人，不要忧虑，向南进发吉祥",
+      "image": "地中生木升，君子以顺德，积小以高大",
+      "image_cn": "地中生长树木上升之象，君子应当顺应德行，积累微小以至高大",
+      "attribute": "上升、升进、发展、积累、循序渐进",
+      "element": "土/木",
+      "direction": "西南/东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：允升，大吉",
+          "explanation": "诚信地上升，大吉。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：孚乃利用禴，无咎",
+          "explanation": "诚信则利于简薄之祭，无咎。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：升虚邑",
+          "explanation": "上升进入空虚的城邑。一往无前之象。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：王用亨于岐山，吉，无咎",
+          "explanation": "君王用于祭祀岐山，吉祥无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：贞吉，升阶",
+          "explanation": "守正则吉，逐步上升。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：冥升，利于不息之贞",
+          "explanation": "昏暗地上升不止。利于不停止地守正。上升至极需知止。"
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "name": "困",
+      "pinyin": "kùn",
+      "name_cn": "泽水困",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "坎(水)",
+      "binary": "011010",
+      "judgment": "亨，贞，大人吉，无咎。有言不信",
+      "judgment_cn": "亨通坚守，大人吉无过。有言语却不被相信",
+      "image": "泽无水困，君子以致命遂志",
+      "image_cn": "泽中无水困顿之象，君子应当献出生命以实现志愿",
+      "attribute": "困境、困顿、贫困、守正、坚持",
+      "element": "金/水",
+      "direction": "西/北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：臀困于株木，入于幽谷，三岁不觌",
+          "explanation": "臀部困在树桩上，陷入幽谷中，三年不见光明。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：困于酒食，朱绂方来，利用亨祀，征凶，无咎",
+          "explanation": "困于酒食之中，红色官服将送来。利于祭祀，出征则凶但无咎。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：困于石，据于蒺藜，入于其宫，不见其妻，凶",
+          "explanation": "困于巨石之下，坐在蒺藜之上。回到家中不见妻子，凶。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：来徐徐，困于金车，吝，有终",
+          "explanation": "缓缓而来被困于金属之车。有憾惜但有好结果。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：劓刖，困于赤绂。乃徐有说，利用祭祀",
+          "explanation": "鼻足受刑困于官位之上。徐徐得以解脱，利于祭祀。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：困于葛藟，于臲卼，曰动悔。有悔，征吉",
+          "explanation": "困于藤蔓缠绕之中，在不安稳之处。动则有悔，知悔则出征可吉。"
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "name": "井",
+      "pinyin": "jǐng",
+      "name_cn": "水风井",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "巽(风)",
+      "binary": "010110",
+      "judgment": "改邑不改井，无丧无得，往来井井",
+      "judgment_cn": "城邑可改而水井不改，没有丧失也没有获得，人们往来取水",
+      "image": "木上有水井，君子以劳民劝相",
+      "image_cn": "木上有水水井之象，君子应当慰劳民众劝勉相助",
+      "attribute": "水井、源泉、滋养、固定不变、公共利益",
+      "element": "水/木",
+      "direction": "北/东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：井泥不食，旧井无禽",
+          "explanation": "井底有泥不可饮用，旧井无水鸟也不来。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：井谷射鲋，瓮敝漏",
+          "explanation": "井底之泉只射小鱼，水瓮破漏无法盛水。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：井渫不食，为我心恻，可用汲，王明并受其福",
+          "explanation": "井水清澄而人不饮用，令我心中悲恻。可用来汲取，王明则天下受福。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：井甃，无咎",
+          "explanation": "修砌井壁，无咎。完善自身以待用。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：井洌，寒泉食",
+          "explanation": "井水清冽，寒冷甘泉可供饮食。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：井收勿幕，有孚元吉",
+          "explanation": "井口敞开不加盖，有诚信则大吉。井养不穷之道。"
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "name": "革",
+      "pinyin": "gé",
+      "name_cn": "泽火革",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "离(火)",
+      "binary": "011101",
+      "judgment": "巳日乃孚，元亨利贞，悔亡",
+      "judgment_cn": "到巳日才有诚信，大亨通利于坚守，悔恨消失",
+      "image": "泽中有火革，君子以治历明时",
+      "image_cn": "泽中有火变革之象，君子应当制定历法以明确时令",
+      "attribute": "变革、改革、革命、蜕变、除旧布新",
+      "element": "金/火",
+      "direction": "西/南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：巩用黄牛之革",
+          "explanation": "用黄牛皮扎实地捆缚。变革之初宜稳固。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：己日乃革之，征吉，无咎",
+          "explanation": "到了己日才改革，出征吉祥无咎。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：征凶，贞厉。革言三就，有孚",
+          "explanation": "出征凶，守正亦有危厉。变革之言再三讨论则有诚信。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：悔亡，有孚改命，吉",
+          "explanation": "悔恨消亡，有诚信则能改变天命，吉祥。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：大人虎变，未占有孚",
+          "explanation": "大人如虎纹般华丽变革，未占就知道有诚信。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：君子豹变，小人革面，征凶，居贞吉",
+          "explanation": "君子如豹纹般文采变革，小人只是表面改变。出征凶，安居守正则吉。"
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "name": "鼎",
+      "pinyin": "dǐng",
+      "name_cn": "火风鼎",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "巽(风)",
+      "binary": "101110",
+      "judgment": "元吉，亨",
+      "judgment_cn": "大吉，亨通",
+      "image": "木上有火鼎，君子以正位凝命",
+      "image_cn": "木上有火烹饪之象鼎器，君子应当端正职位凝聚使命",
+      "attribute": "鼎新、建立、烹饪、权力、稳固",
+      "element": "火/木",
+      "direction": "南/东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：鼎颠趾，利出否。得妾以其子，无咎",
+          "explanation": "鼎脚颠倒，利于倒出腐败之物。得妾因她有儿子，无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：鼎有实，我仇有疾，不我能即，吉",
+          "explanation": "鼎中有充实之物。我对手有疾不能接近我，吉祥。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：鼎耳革，其行塞，雉膏不食。方雨亏悔，终吉",
+          "explanation": "鼎耳变革行动受阻。美味未食。刚下雨洗去懊悔，终获吉祥。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：鼎折足，覆公餗，其形渥，凶",
+          "explanation": "鼎足折断倾覆了王公的粥食。形象狼狈，凶。力薄难承重任。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：鼎黄耳金铉，利贞",
+          "explanation": "鼎有黄色耳和金属横杠。利于守正。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：鼎玉铉，大吉，无不利",
+          "explanation": "鼎有玉制的横杠。大吉，无所不利。"
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "name": "震",
+      "pinyin": "zhèn",
+      "name_cn": "震为雷",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "震(雷)",
+      "binary": "001001",
+      "judgment": "亨。震来虩虩，笑言哑哑，震惊百里，不丧匕鬯",
+      "judgment_cn": "亨通。雷震到来令人惊惧，继而谈笑自若，雷声震惊百里，手中的祭器却不失落",
+      "image": "洊雷震，君子以恐惧修省",
+      "image_cn": "雷声重叠震动之象，君子应当心存恐惧修养反省",
+      "attribute": "震动、惊雷、惊醒、震撼、行动",
+      "element": "木",
+      "direction": "东",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：震来虩虩，后笑言哑哑，吉",
+          "explanation": "雷震时恐惧，过后笑语闲闲，吉祥。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：震来厉，亿丧贝，跻于九陵，勿逐，七日得",
+          "explanation": "雷震猛烈，料想会丧失钱财。登于高陵之上，不必追赶，七日可得。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：震苏苏，震行无眚",
+          "explanation": "雷震使人心神不安。在震动中行动则无灾。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：震遂泥",
+          "explanation": "雷震陷入泥中。震动之力受困。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：震往来厉，亿无丧，有事",
+          "explanation": "雷震来去猛烈，料想不会有大损失。有事可做。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：震索索，视矍矍，征凶。震不于其躬，于其邻，无咎。婚媾有言",
+          "explanation": "雷震令人畏缩不前目光惊恐。出征凶。震不在自身而在邻居，无咎。婚媾会有闲言。"
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "name": "艮",
+      "pinyin": "gèn",
+      "name_cn": "艮为山",
+      "upper_trigram": "艮(山)",
+      "lower_trigram": "艮(山)",
+      "binary": "100100",
+      "judgment": "艮其背，不获其身，行其庭，不见其人，无咎",
+      "judgment_cn": "止于背部，不得其身；行于庭院不见其人，无过",
+      "image": "兼山艮，君子以思不出其位",
+      "image_cn": "两山并立静止之象，君子思虑不超出自己的职位",
+      "attribute": "静止、停止、稳重、知止、如山",
+      "element": "土",
+      "direction": "东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：艮其趾，无咎，利永贞",
+          "explanation": "止住脚趾，无咎。利于长久守正。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：艮其腓，不拯其随，其心不快",
+          "explanation": "止住小腿肚，不能救助想跟随的人。心中不快。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：艮其限，列其夤，厉薰心",
+          "explanation": "止住腰部，裂开脊肉。危险熏心。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：艮其身，无咎",
+          "explanation": "止住自身，无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：艮其辅，言有序，悔亡",
+          "explanation": "止住口辅，言语有条理，悔恨消亡。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：敦艮，吉",
+          "explanation": "敦厚地止住，吉祥。止于至善。"
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "name": "渐",
+      "pinyin": "jiàn",
+      "name_cn": "风山渐",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "艮(山)",
+      "binary": "110100",
+      "judgment": "女归吉，利贞",
+      "judgment_cn": "女子出嫁吉祥，利于坚守正道",
+      "image": "山上有木渐，君子以居贤德善俗",
+      "image_cn": "山上有树木渐进生长之象，君子居于贤德之地改善风俗",
+      "attribute": "渐进、循序渐进、逐步、积累、婚姻",
+      "element": "木/土",
+      "direction": "东南/东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：鸿渐于干，小子厉，有言，无咎",
+          "explanation": "鸿雁渐近于河岸边。小子有危险，有言语议论但无咎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：鸿渐于磐，饮食衎衎，吉",
+          "explanation": "鸿雁渐近到了大石上，饮食和乐，吉祥。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：鸿渐于陆，夫征不复，妇孕不育，凶。利御寇",
+          "explanation": "鸿雁渐近到了高平地。丈夫出征不回，妇女怀孕不育，凶。利于抵御盗寇。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：鸿渐于木，或得其桷，无咎",
+          "explanation": "鸿雁渐近到了树上。或能找到平枝栖息，无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：鸿渐于陵，妇三岁不孕，终莫之胜，吉",
+          "explanation": "鸿雁渐近到了山陵。妇人三年不孕，最终无人能胜过，吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：鸿渐于逵，其羽可用为仪，吉",
+          "explanation": "鸿雁渐近到了大道。其羽毛可作礼仪装饰，吉祥。"
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "name": "归妹",
+      "pinyin": "guī mèi",
+      "name_cn": "雷泽归妹",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "兑(泽)",
+      "binary": "001011",
+      "judgment": "征凶，无攸利",
+      "judgment_cn": "征进有凶险，无所利",
+      "image": "泽上有雷归妹，君子以永终知敝",
+      "image_cn": "泽上有雷嫁妹之象，君子应当考虑长远结局知道可能的弊病",
+      "attribute": "婚嫁、归属、结合、感情归宿、非常规婚姻",
+      "element": "木/金",
+      "direction": "东/西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：归妹以娣，跛能履，征吉",
+          "explanation": "嫁妹以娣陪嫁，跛脚而能行走。出征吉祥。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：眇能视，利幽人之贞",
+          "explanation": "独眼而能视物。利于幽隐之人守正。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：归妹以须，反归以娣",
+          "explanation": "嫁妹以姐姐，反而以妹妹陪嫁回去。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：归妹愆期，迟归有时",
+          "explanation": "嫁妹延误了婚期，虽迟而终能归嫁。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：帝乙归妹，其君之袂，不如其娣之袂良。月几望，吉",
+          "explanation": "帝乙嫁妹，正妻的衣袖不如陪嫁妹妹的好。月将满圆，吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：女承筐无实，士刲羊无血，无攸利",
+          "explanation": "女子手捧空筐无物，男子宰羊不见血。无所利。"
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "name": "丰",
+      "pinyin": "fēng",
+      "name_cn": "雷火丰",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "离(火)",
+      "binary": "001101",
+      "judgment": "亨，王假之，勿忧，宜日中",
+      "judgment_cn": "亨通，君王亲临，不必忧虑，宜如日中天",
+      "image": "雷电皆至丰，君子以折狱致刑",
+      "image_cn": "雷电皆至丰盛之象，君子应当断案施刑",
+      "attribute": "丰盛、盛大、丰盈、鼎盛、光明",
+      "element": "木/火",
+      "direction": "东/南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：遇其配主，虽旬无咎，往有尚",
+          "explanation": "遇到匹配的主人，虽过十日也无咎。前往有嘉尚。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：丰其蔀，日中见斗，往得疑疾。有孚发若，吉",
+          "explanation": "丰盛之时遮蔽如日食般昏暗，日当中而见北斗。诚信被启发则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：丰其沛，日中见沬。折其右肱，无咎",
+          "explanation": "丰盛之时愈发昏暗，日中如黄昏。折断了右臂，无咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：丰其蔀，日中见斗。遇其夷主，吉",
+          "explanation": "丰盛被遮蔽，日当中而见北斗。遇到平凡的主人，吉祥。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：来章，有庆誉，吉",
+          "explanation": "美好光明归来，有喜庆和美誉，吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：丰其屋，蔀其家，窥其户，阒其无人，三岁不觌，凶",
+          "explanation": "房屋丰盛却遮蔽其家。窥视其门户寂静无人，三年不见人影，凶。"
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "name": "旅",
+      "pinyin": "lǚ",
+      "name_cn": "火山旅",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "艮(山)",
+      "binary": "101100",
+      "judgment": "小亨，旅贞吉",
+      "judgment_cn": "小有亨通，旅途中坚守正道则吉",
+      "image": "山上有火旅，君子以明慎用刑而不留狱",
+      "image_cn": "山上有火旅居之象，君子应当明察谨慎用刑不滞留案件",
+      "attribute": "旅居、旅行、客居、行旅、漂泊",
+      "element": "火/土",
+      "direction": "南/东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：旅琐琐，斯其所取灾",
+          "explanation": "旅居时琐碎计较，这正是取祸之道。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：旅即次，怀其资，得童仆贞",
+          "explanation": "旅居找到了住处，怀有资财，得到了忠贞的童仆。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：旅焚其次，丧其童仆，贞厉",
+          "explanation": "旅居之处失火被焚，丧失童仆。守正亦有危厉。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：旅于处，得其资斧，我心不快",
+          "explanation": "旅居在某一处，得到了资财和防身器具。但我心中并不快乐。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：射雉，一矢亡，终以誉命",
+          "explanation": "射野鸡，一支箭丢失。最终获得美誉和爵命。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：鸟焚其巢，旅人先笑后号咷。丧牛于易，凶",
+          "explanation": "鸟巢被焚烧。旅人先笑后哭嚎。在田畔丢失了牛，凶。"
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "name": "巽",
+      "pinyin": "xùn",
+      "name_cn": "巽为风",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "巽(风)",
+      "binary": "110110",
+      "judgment": "小亨，利有攸往，利见大人",
+      "judgment_cn": "小有亨通，利于有所前往，利于见大人",
+      "image": "随风巽，君子以申命行事",
+      "image_cn": "风随风而入之象，君子应当反复申明命令推行事务",
+      "attribute": "柔顺、进入、谦逊、渗透、风行",
+      "element": "木",
+      "direction": "东南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：进退，利武人之贞",
+          "explanation": "进退不定，利于武人守正之道。柔顺之始贵在果断。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：巽在床下，用史巫纷若，吉，无咎",
+          "explanation": "巽顺而伏在床下，用众多史巫祈禳。吉祥无咎。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：频巽，吝",
+          "explanation": "皱着眉头巽顺，有憾惜。勉强顺从不可取。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：悔亡，田获三品",
+          "explanation": "悔恨消亡，打猎获得三种猎物。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：贞吉，悔亡，无不利。无初有终，先庚三日，后庚三日，吉",
+          "explanation": "守正则吉悔亡无不利。无好的开始有好的结果。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：巽在床下，丧其资斧，贞凶",
+          "explanation": "巽顺过头伏在床下，丧失资财器具。守正也凶。柔极则失其道。"
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "name": "兑",
+      "pinyin": "duì",
+      "name_cn": "兑为泽",
+      "upper_trigram": "兑(泽)",
+      "lower_trigram": "兑(泽)",
+      "binary": "011011",
+      "judgment": "亨，利贞",
+      "judgment_cn": "亨通，利于坚守正道",
+      "image": "丽泽兑，君子以朋友讲习",
+      "image_cn": "两泽相连喜悦之象，君子应当与朋友讲习讨论",
+      "attribute": "喜悦、言说、交流、和悦、口舌",
+      "element": "金",
+      "direction": "西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：和兑，吉",
+          "explanation": "和悦待人，吉祥。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：孚兑，吉，悔亡",
+          "explanation": "以诚信悦人，吉祥，悔恨消亡。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：来兑，凶",
+          "explanation": "主动来取悦于人，凶。悦不以道则凶。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：商兑未宁，介疾有喜",
+          "explanation": "商量和悦而未安宁，除去疾病则有喜。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：孚于剥，有厉",
+          "explanation": "诚信被剥蚀，有危险。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：引兑",
+          "explanation": "引导他人喜悦。悦之极，需引导而非强迫。"
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "name": "涣",
+      "pinyin": "huàn",
+      "name_cn": "风水涣",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "坎(水)",
+      "binary": "110010",
+      "judgment": "亨。王假有庙，利涉大川，利贞",
+      "judgment_cn": "亨通。君王到宗庙，利于渡过大河，利于坚守",
+      "image": "风行水上涣，先王以享于帝立庙",
+      "image_cn": "风行水上涣散之象，先王祭祀上帝建立宗庙",
+      "attribute": "涣散、离散、流通、化解、聚合人心",
+      "element": "木/水",
+      "direction": "东南/北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：用拯马壮，吉",
+          "explanation": "用强壮的马来拯救，吉祥。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：涣奔其机，悔亡",
+          "explanation": "涣散时奔向可依凭之处，悔恨消亡。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：涣其躬，无悔",
+          "explanation": "涣散只及自身，无悔。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：涣其群，元吉。涣有丘，匪夷所思",
+          "explanation": "涣散其私党，大吉。涣散中却有山丘般的聚合，非平常人所能思及。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：涣汗其大号，涣王居，无咎",
+          "explanation": "涣散之时发布重大的号令，涣发王者的居处。无咎。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：涣其血，去逖出，无咎",
+          "explanation": "涣散其血光之灾，远离而去，无咎。"
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "name": "节",
+      "pinyin": "jié",
+      "name_cn": "水泽节",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "兑(泽)",
+      "binary": "010011",
+      "judgment": "亨。苦节不可贞",
+      "judgment_cn": "亨通。过分的节制不可固守",
+      "image": "泽上有水节，君子以制数度议德行",
+      "image_cn": "泽上有水节制之象，君子应当制定礼制法度评议道德行为",
+      "attribute": "节制、节度、限度、节约、适度",
+      "element": "水/金",
+      "direction": "北/西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：不出户庭，无咎",
+          "explanation": "不走出门户院落，无咎。知节之道。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：不出门庭，凶",
+          "explanation": "不走出大门，凶。节制过头反受其害。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：不节若，则嗟若，无咎",
+          "explanation": "不知节制，就会嗟叹。既然嗟叹反思则无咎。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：安节，亨",
+          "explanation": "安于节制，亨通。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：甘节，吉。往有尚",
+          "explanation": "以甜美的节制待人，吉祥。前往有嘉尚。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：苦节，贞凶，悔亡",
+          "explanation": "苦涩严苛的节制，守正也有凶。知悔则可消亡。"
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "name": "中孚",
+      "pinyin": "zhōng fú",
+      "name_cn": "风泽中孚",
+      "upper_trigram": "巽(风)",
+      "lower_trigram": "兑(泽)",
+      "binary": "110011",
+      "judgment": "豚鱼吉，利涉大川，利贞",
+      "judgment_cn": "以豚鱼祭祀也吉，利于渡大河，利于坚守",
+      "image": "泽上有风中孚，君子以议狱缓死",
+      "image_cn": "泽上有风诚信之象，君子应当审议案件宽缓死刑",
+      "attribute": "诚信、信实、中正信孚、感化、忠信",
+      "element": "木/金",
+      "direction": "东南/西",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：虞吉，有它不燕",
+          "explanation": "安守本分则吉，有所他求则不安宁。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：鸣鹤在阴，其子和之。我有好爵，吾与尔靡之",
+          "explanation": "白鹤在阴处鸣叫，小鹤和声相应。我有美酒佳爵，与你共享。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：得敌，或鼓或罢，或泣或歌",
+          "explanation": "遇到敌手，或击鼓进攻或罢兵停战，或哭泣或歌唱。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：月几望，马匹亡，无咎",
+          "explanation": "月亮将满未满，马匹丢失。无咎。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：有孚挛如，无咎",
+          "explanation": "以诚信相系相牵，无咎。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：翰音登于天，贞凶",
+          "explanation": "飞鸟之音升到天上。守正也有凶。诚信过度则不可持久。"
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "name": "小过",
+      "pinyin": "xiǎo guò",
+      "name_cn": "雷山小过",
+      "upper_trigram": "震(雷)",
+      "lower_trigram": "艮(山)",
+      "binary": "001100",
+      "judgment": "亨，利贞。可小事，不可大事",
+      "judgment_cn": "亨通利于坚守，可做小事不可做大事",
+      "image": "山上有雷小过，君子以行过乎恭，丧过乎哀，用过乎俭",
+      "image_cn": "山上有雷小有过越之象，君子行为可以过于恭敬，丧事可过于悲哀，用度可过于节俭",
+      "attribute": "小有过越、小事过度、细节关注、适当调整",
+      "element": "木/土",
+      "direction": "东/东北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：飞鸟以凶",
+          "explanation": "飞鸟逆上而招凶。小过之初宜下不宜上。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：过其祖，遇其妣。不及其君，遇其臣，无咎",
+          "explanation": "超越祖父遇见祖母。未及君主遇见臣子。无咎。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：弗过防之，从或戕之，凶",
+          "explanation": "不过分防范，跟随或遭戕害，凶。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：无咎，弗过遇之。往厉必戒，勿用永贞",
+          "explanation": "无咎，不过分而恰好相遇。前往有危厉须警戒。不可固执守常。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：密云不雨，自我西郊。公弋取彼在穴",
+          "explanation": "密云无雨自西郊而来。王公射取穴中之物。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：弗遇过之，飞鸟离之，凶，是谓灾眚",
+          "explanation": "不相遇而过分越出。飞鸟遭遇罗网，凶。这就是灾祸。"
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "name": "既济",
+      "pinyin": "jì jì",
+      "name_cn": "水火既济",
+      "upper_trigram": "坎(水)",
+      "lower_trigram": "离(火)",
+      "binary": "010101",
+      "judgment": "亨小，利贞。初吉终乱",
+      "judgment_cn": "小有亨通利于坚守，开始吉祥最终可能混乱",
+      "image": "水在火上既济，君子以思患而豫防之",
+      "image_cn": "水在火上事已成功之象，君子应当思虑忧患预先防范",
+      "attribute": "完成、成功、守成、既成、功成身退",
+      "element": "水/火",
+      "direction": "北/南",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阳",
+          "original": "初九：曳其轮，濡其尾，无咎",
+          "explanation": "拖住车轮，沾湿尾巴。无咎。成功之初宜谨慎。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阴",
+          "original": "六二：妇丧其茀，勿逐，七日得",
+          "explanation": "妇人丢失了车帘，不必追寻，七日自然得到。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阳",
+          "original": "九三：高宗伐鬼方，三年克之，小人勿用",
+          "explanation": "高宗征伐鬼方，三年才战胜。小人不可重用。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阴",
+          "original": "六四：繻有衣袽，终日戒",
+          "explanation": "有破旧棉衣可以塞漏，终日警戒。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阳",
+          "original": "九五：东邻杀牛，不如西邻之禴祭，实受其福",
+          "explanation": "东邻杀牛盛祭不如西邻简薄的祭祀，更能实受其福。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阴",
+          "original": "上六：濡其首，厉",
+          "explanation": "沾湿了头，危险。既济之极则转为未济。"
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "name": "未济",
+      "pinyin": "wèi jì",
+      "name_cn": "火水未济",
+      "upper_trigram": "离(火)",
+      "lower_trigram": "坎(水)",
+      "binary": "101010",
+      "judgment": "亨。小狐汔济，濡其尾，无攸利",
+      "judgment_cn": "亨通。小狐狸将要渡过河时沾湿了尾巴，无所利",
+      "image": "火在水上未济，君子以慎辨物居方",
+      "image_cn": "火在水上事未完成之象，君子应当谨慎分辨事物各居其位",
+      "attribute": "未完成、新的开始、无限可能、不完美、生生不息",
+      "element": "火/水",
+      "direction": "南/北",
+      "lines": [
+        {
+          "position": 1,
+          "yin_yang": "阴",
+          "original": "初六：濡其尾，吝",
+          "explanation": "沾湿了尾巴，有憾惜。不知深浅而冒进则吝。"
+        },
+        {
+          "position": 2,
+          "yin_yang": "阳",
+          "original": "九二：曳其轮，贞吉",
+          "explanation": "拖住车轮不使急行，守正则吉。"
+        },
+        {
+          "position": 3,
+          "yin_yang": "阴",
+          "original": "六三：未济，征凶，利涉大川",
+          "explanation": "尚未成功，出征则凶，但利于渡大河。矛盾之中见转机。"
+        },
+        {
+          "position": 4,
+          "yin_yang": "阳",
+          "original": "九四：贞吉，悔亡。震用伐鬼方，三年有赏于大国",
+          "explanation": "守正则吉悔亡。震动军威讨伐鬼方，三年功成受大国赏赐。"
+        },
+        {
+          "position": 5,
+          "yin_yang": "阴",
+          "original": "六五：贞吉，无悔。君子之光，有孚，吉",
+          "explanation": "守正则吉无悔。君子的光辉因有诚信而得吉祥。"
+        },
+        {
+          "position": 6,
+          "yin_yang": "阳",
+          "original": "上九：有孚于饮酒，无咎。濡其首，有孚失是",
+          "explanation": "诚信地饮酒，无咎。但沉溺其中如沾湿了头，虽有诚信也失其正道。"
+        }
+      ]
+    }
+  ],
+  "structure_notes": {
+    "八卦": [
+      {
+        "name": "乾",
+        "symbol": "☰",
+        "nature": "天",
+        "element": "金",
+        "direction": "西北",
+        "family": "父"
+      },
+      {
+        "name": "兑",
+        "symbol": "☱",
+        "nature": "泽",
+        "element": "金",
+        "direction": "西",
+        "family": "少女"
+      },
+      {
+        "name": "离",
+        "symbol": "☲",
+        "nature": "火",
+        "element": "火",
+        "direction": "南",
+        "family": "中女"
+      },
+      {
+        "name": "震",
+        "symbol": "☳",
+        "nature": "雷",
+        "element": "木",
+        "direction": "东",
+        "family": "长男"
+      },
+      {
+        "name": "巽",
+        "symbol": "☴",
+        "nature": "风",
+        "element": "木",
+        "direction": "东南",
+        "family": "长女"
+      },
+      {
+        "name": "坎",
+        "symbol": "☵",
+        "nature": "水",
+        "element": "水",
+        "direction": "北",
+        "family": "中男"
+      },
+      {
+        "name": "艮",
+        "symbol": "☶",
+        "nature": "山",
+        "element": "土",
+        "direction": "东北",
+        "family": "少男"
+      },
+      {
+        "name": "坤",
+        "symbol": "☷",
+        "nature": "地",
+        "element": "土",
+        "direction": "西南",
+        "family": "母"
+      }
+    ],
+    "卦序歌": "乾坤屯蒙需讼师，比小畜兮履泰否。同人大有谦豫随，蛊临观兮噬嗑贲。剥复无妄大畜颐，大过坎离三十备。咸恒遁兮及大壮，晋与明夷家人睽。蹇解损益夬姤萃，升困井革鼎震继。艮渐归妹丰旅巽，兑涣节兮中孚至。小过既济兼未济，是为下经三十四。"
+  }
+}

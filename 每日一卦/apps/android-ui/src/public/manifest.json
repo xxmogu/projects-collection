@@ -1,0 +1,24 @@
+{
+  "name": "周易每日一卦",
+  "short_name": "每日一卦",
+  "description": "以最轻量的方式将《易经》智慧融入日常生活",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#FFFBFF",
+  "background_color": "#FFFBFF",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='32' fill='%23B8402C'/><text y='132' font-size='120' text-anchor='middle' x='96'>☯</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%23B8402C'/><text y='360' font-size='320' text-anchor='middle' x='256'>☯</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

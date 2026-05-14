@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p android-tools)",
+      "Bash(curl -L -o android-tools/jdk17.zip \"https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse\")"
+    ]
+  }
+}

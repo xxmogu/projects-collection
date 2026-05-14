@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>周易每日一卦 · 测试套件</title>
+  <style>
+    body {
+      font-family: 'Consolas', 'Courier New', monospace;
+      max-width: 800px;
+      margin: 24px auto;
+      padding: 0 16px;
+      background: #1a1a2e;
+      color: #eee;
+    }
+    h1 { color: #ff6b6b; font-size: 24px; }
+    .summary { margin: 16px 0; padding: 12px; border-radius: 8px; }
+    .pass { background: #1b4332; }
+    .fail { background: #3e1e1e; }
+  </style>
+</head>
+<body>
+  <h1>🧪 周易每日一卦 · 测试套件</h1>
+  <p>打开浏览器控制台 (F12) 查看测试详情。</p>
+  <div id="results"></div>
+
+  <script type="module">
+    import { summary } from './test-runner.js';
+    import './test-algorithms.js';
+    import './test-state.js';
+
+    const result = summary();
+
+    const div = document.getElementById('results');
+    const summaryBox = document.createElement('div');
+    summaryBox.className = `summary ${result.failed > 0 ? 'fail' : 'pass'}`;
+
+    const total = document.createElement('strong');
+    total.textContent = `总计: ${result.passed + result.failed} 测试`;
+    summaryBox.append(total, document.createElement('br'));
+    summaryBox.append(`✓ 通过: ${result.passed}`, document.createElement('br'));
+    summaryBox.append(result.failed > 0 ? `✗ 失败: ${result.failed}` : '🎉 全部通过!');
+    div.replaceChildren(summaryBox);
+  </script>
+</body>
+</html>

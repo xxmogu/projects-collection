@@ -1,0 +1,39 @@
+{
+  "name": "@yilan/iching",
+  "version": "1.1.0",
+  "description": "Atomic programming framework for 周易·每日一卦 (I Ching Daily Hexagram)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "build:browser": "node esbuild.config.mjs",
+    "build:all": "npm run build && npm run build:browser",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src --ext .ts",
+    "clean": "rm -rf dist dist-browser"
+  },
+  "keywords": [
+    "iching",
+    "zhouyi",
+    "hexagram",
+    "divination",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.20.2",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "lunar-javascript": "^1.7.7"
+  }
+}
